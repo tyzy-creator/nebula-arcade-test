@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[TEST] Vacuum the Nebula · Nebula Arcade</title>
+<meta name="claude:search" content="Game page for Vacuum the Nebula, the first Nebula Arcade game for TikTok LIVE: a screenshot gallery, a description, what viewers can do with gifts, features, what you need, and a Get it section with how to get the game through the Nebula Arcade Discord or the free launcher.">
+<meta name="description" content="Vacuum the Nebula: clean 1,000,000 stardust off a tiny planet while your TikTok LIVE viewers send meteors, black holes, cleaner drones and UFO resets with their gifts.">
+<meta property="og:title" content="Vacuum the Nebula · Nebula Arcade">
+<meta property="og:description" content="Clean 1,000,000 stardust while your TikTok LIVE chat decides how it goes. Gifts rain meteors, open black holes, send cleaner drones and call in a UFO.">
+<meta property="og:image" content="../assets/img/games/vacuum-the-nebula/gameplay.jpg">
+<meta name="theme-color" content="#07040F">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="game-page">
+<div class="test-bar" role="note"><b>TEST SITE</b><span>For Developers and Beta Testers. Things here may be unfinished.</span><a href="https://tyzy-creator.github.io/nebula-arcade/">Go to the real site</a></div>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="hc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="pd" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#1C0E36"/><stop offset=".6" stop-color="#0A0418"/><stop offset="1" stop-color="#04020A"/></radialGradient>
+    <linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".45" stop-color="#FF5AC8"/><stop offset=".62" stop-color="#FFB8EE"/><stop offset="1" stop-color="#6F7BFF"/></linearGradient>
+    <linearGradient id="rb" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#B14CFF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 240 240">
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 1 228 120" fill="none" stroke="url(#rb)" stroke-width="12" opacity=".7"/></g>
+      <circle cx="120" cy="120" r="64" fill="url(#pd)" stroke="url(#hc)" stroke-width="8"/>
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="url(#rf)" stroke-width="13" stroke-linecap="round"/><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="#FFF0FB" stroke-width="4" stroke-linecap="round"/></g>
+    </symbol>
+    <linearGradient id="hzRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="hzBody" cx="50%" cy="8%" r="70%"><stop offset="0" stop-color="#1E0F3D"/><stop offset=".45" stop-color="#0B0520"/><stop offset="1" stop-color="#03010A"/></radialGradient>
+    <linearGradient id="hzRing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset=".2" stop-color="#6F7BFF"/><stop offset=".5" stop-color="#FF8BE0"/><stop offset=".8" stop-color="#B14CFF"/><stop offset="1" stop-color="#B14CFF" stop-opacity="0"/></linearGradient>
+    <filter id="hzBlur" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+</svg>
+
+<div class="space" aria-hidden="true"><div class="neb neb-a"></div><div class="neb neb-b"></div><div class="neb neb-c"></div><canvas id="sky"></canvas></div>
+
+<header class="site-head" id="top">
+  <a class="brand" href="../index.html" aria-label="Nebula Arcade home">
+    <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="../index.html#how">How it works</a>
+    <a href="../index.html#games" aria-current="page">Games</a>
+    <a href="../index.html#launcher">Launcher</a>
+    <a href="../index.html#faq">FAQ</a>
+    <a href="../index.html#support">Support</a>
+  </nav>
+  <div class="head-cta">
+    <a class="btn ghost small hide-sm" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a>
+    <a class="btn primary small" href="../index.html#download">Download</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="gp">
+  <a class="gp-back" href="../index.html#games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All games</a>
+
+  <!-- TOP: pictures + get box -->
+  <section class="gp-top">
+    <div class="gp-gallery" id="gallery" aria-roledescription="carousel" aria-label="Vacuum the Nebula pictures">
+      <div class="gp-stage shot-frame">
+          <figure class="gp-slide on" data-i="0"><picture><source srcset="../assets/img/vacuum-the-nebula.webp" type="image/webp"><img src="../assets/img/vacuum-the-nebula.jpg" width="960" height="540" alt="Vacuum the Nebula: a vacuum hose aimed at a glittering purple stardust field under a pink nebula sky"></picture><figcaption>Vacuum the Nebula</figcaption></figure>
+          <figure class="gp-slide" data-i="1" hidden><picture><source srcset="../assets/img/games/vacuum-the-nebula/gameplay.webp" type="image/webp"><img src="../assets/img/games/vacuum-the-nebula/gameplay.jpg" width="1280" height="720" loading="lazy" alt="Gameplay: vacuuming a trail through the stardust while viewer gifts show on the left, with Turbo Suction and a Cleaner Drone running"></picture><figcaption>Gifts change the game as you play</figcaption></figure>
+          <figure class="gp-slide" data-i="2" hidden><picture><source srcset="../assets/img/games/vacuum-the-nebula/black-hole.webp" type="image/webp"><img src="../assets/img/games/vacuum-the-nebula/black-hole.jpg" width="1280" height="720" loading="lazy" alt="A black hole opens over the planet and sprays stardust while a viewer sends a Cleaner Drone"></picture><figcaption>Black Hole: don’t get pulled in</figcaption></figure>
+          <figure class="gp-slide" data-i="3" hidden><picture><source srcset="../assets/img/games/vacuum-the-nebula/spin-the-wheel.webp" type="image/webp"><img src="../assets/img/games/vacuum-the-nebula/spin-the-wheel.jpg" width="1280" height="720" loading="lazy" alt="The Lucky Wheel spinning in the middle of the screen with slices like Jackpot, Jail 15s and Turbo 15s"></picture><figcaption>Spin the Wheel: one gift, any prize</figcaption></figure>
+          <figure class="gp-slide" data-i="4" hidden><picture><source srcset="../assets/img/games/vacuum-the-nebula/reset.webp" type="image/webp"><img src="../assets/img/games/vacuum-the-nebula/reset.jpg" width="1280" height="720" loading="lazy" alt="A UFO arrives for a reset and the save timer counts down from 59, asking viewers to send Interstellar to save"></picture><figcaption>Reset incoming: viewers have 60 seconds to save you</figcaption></figure>
+          <figure class="gp-slide" data-i="5" hidden><picture><source srcset="../assets/img/games/vacuum-the-nebula/theme-frozen.webp" type="image/webp"><img src="../assets/img/games/vacuum-the-nebula/theme-frozen.jpg" width="1280" height="720" loading="lazy" alt="The Frozen theme: icy white stardust under a blue sky, with a Force Field up"></picture><figcaption>Frozen theme</figcaption></figure>
+          <figure class="gp-slide" data-i="6" hidden><picture><source srcset="../assets/img/games/vacuum-the-nebula/theme-inferno.webp" type="image/webp"><img src="../assets/img/games/vacuum-the-nebula/theme-inferno.jpg" width="1280" height="720" loading="lazy" alt="The Inferno theme: orange and gold stardust under a fiery sky"></picture><figcaption>Inferno theme</figcaption></figure>
+        <button class="gp-arrow prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="gp-arrow next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <span class="gp-count" aria-live="polite">1 / 7</span>
+      </div>
+      <p class="gp-cap" aria-hidden="true">Vacuum the Nebula</p>
+      <div class="gp-thumbs" role="group" aria-label="Choose a picture">
+          <button class="gp-thumb on" type="button" data-i="0" aria-label="Show picture 1: Vacuum the Nebula" aria-current="true"><img src="../assets/img/vacuum-the-nebula.webp" onerror="this.onerror=null;this.src='../assets/img/vacuum-the-nebula.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="1" aria-label="Show picture 2: Gifts change the game as you play"><img src="../assets/img/games/vacuum-the-nebula/gameplay.webp" onerror="this.onerror=null;this.src='../assets/img/games/vacuum-the-nebula/gameplay.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="2" aria-label="Show picture 3: Black Hole: don’t get pulled in"><img src="../assets/img/games/vacuum-the-nebula/black-hole.webp" onerror="this.onerror=null;this.src='../assets/img/games/vacuum-the-nebula/black-hole.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="3" aria-label="Show picture 4: Spin the Wheel: one gift, any prize"><img src="../assets/img/games/vacuum-the-nebula/spin-the-wheel.webp" onerror="this.onerror=null;this.src='../assets/img/games/vacuum-the-nebula/spin-the-wheel.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="4" aria-label="Show picture 5: Reset incoming: viewers have 60 seconds to save you"><img src="../assets/img/games/vacuum-the-nebula/reset.webp" onerror="this.onerror=null;this.src='../assets/img/games/vacuum-the-nebula/reset.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="5" aria-label="Show picture 6: Frozen theme"><img src="../assets/img/games/vacuum-the-nebula/theme-frozen.webp" onerror="this.onerror=null;this.src='../assets/img/games/vacuum-the-nebula/theme-frozen.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="6" aria-label="Show picture 7: Inferno theme"><img src="../assets/img/games/vacuum-the-nebula/theme-inferno.webp" onerror="this.onerror=null;this.src='../assets/img/games/vacuum-the-nebula/theme-inferno.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+      </div>
+    </div>
+
+    <aside class="gp-box glass" aria-labelledby="gameName">
+      <span class="pill">Coming soon</span>
+      <h1 id="gameName">Vacuum the Nebula</h1>
+      <p class="gp-tag">Clean 1,000,000 stardust off a tiny planet while your TikTok LIVE chat decides how it goes.</p>
+      <dl class="gp-facts">
+        <div><dt>Type</dt><dd>Chat-controlled cleaning game</dd></div>
+        <div><dt>Runs in</dt><dd>The Nebula Arcade launcher (Windows 10 and 11)</dd></div>
+        <div><dt>Works with</dt><dd>Your TikTok LIVE directly, or TikFinity or BetterTok Desktop</dd></div>
+        <div><dt>Screen</dt><dd>Wide 16:9 or Tall 9:16</dd></div>
+        <div><dt>Price</dt><dd>Announced at launch</dd></div>
+      </dl>
+      <a class="btn primary big gp-get" href="#get"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1s3 1 5 1zm0 0c1.5-3 5-3.5 5-1s-3 1-5 1z"/></svg>Get it</a>
+      <p class="gp-own">Already have it? Open the launcher, go to <b>Library</b> and press <b>Play</b>.</p>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="gp-sec gp-about">
+    <div class="gp-about-copy">
+      <p class="eyebrow">About the game</p>
+      <h2>A million stardust. One vacuum. A chat that won’t let you finish.</h2>
+      <p>You land on a tiny planet buried under 1,000,000 glittering stardust, and your job is to vacuum all of it. Sounds easy, until your viewers get involved.</p>
+      <p>Every gift, like and follow does something. Some rain meteors and comets full of new stardust, open a black hole that drags you around, lock you in a cage or flip your controls. Others send cleaner drones, turbo suction or a force field to help you out. And when someone calls in a UFO, the whole chat has 60 seconds to save you before the planet fills back up.</p>
+      <p>You decide which gift does what, so the game fits your stream, your viewers and your budget.</p>
+    </div>
+    <ul class="gp-goodto glass">
+      <li><b>1,000,000</b><span>stardust to clean</span></li>
+      <li><b>16</b><span>kinds of gift action</span></li>
+      <li><b>7</b><span>themes that recolor everything</span></li>
+      <li><b>6</b><span>prize wheel styles</span></li>
+    </ul>
+  </section>
+
+  <!-- WHAT VIEWERS CAN DO -->
+  <section class="gp-sec">
+    <div class="sec-head"><p class="eyebrow">Your chat, your rules</p><h2>What your viewers can do</h2><p>Pick any of these for any gift, for likes, follows and shares, or for chat commands.</p></div>
+    <div class="gp-acts">
+      <div class="gp-act glass bad"><h3>Add stardust</h3><p>Meteor showers and comets crash down with 1,000 to 100,000 new stardust, or any amount you pick.</p></div>
+      <div class="gp-act glass good"><h3>Remove stardust</h3><p>Lightning clears the thickest patches. Exactly the amount you set comes off.</p></div>
+      <div class="gp-act glass bad"><h3>Make it harder</h3><ul class="gp-chips"><li>Jail</li><li>Black Hole</li><li>Clogged Vacuum</li><li>Space Sickness</li><li>Eclipse</li><li>Solar Wind</li><li>Zero Gravity</li></ul></div>
+      <div class="gp-act glass good"><h3>Help you out</h3><ul class="gp-chips"><li>Turbo Suction</li><li>Cleaner Drone</li><li>Force Field</li></ul></div>
+      <div class="gp-act glass big"><h3>The big moments</h3><ul class="gp-chips"><li>Reset with a save timer</li><li>Save</li><li>Full reset</li><li>Spin the Wheel</li></ul></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="gp-sec">
+    <div class="sec-head"><p class="eyebrow">Made for streaming</p><h2>Built for your LIVE</h2></div>
+    <div class="mini-grid gp-feats">
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1s3 1 5 1zm0 0c1.5-3 5-3.5 5-1s-3 1-5 1z"/></svg></span><h4>Every gift is yours to set</h4><p>Search the action you want and give it to any gift. Combos, likes, follows and shares too.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 5v16M4 13h16M6.3 7.3l11.4 11.4M17.7 7.3L6.3 18.7M10 2h4l-2 3z"/></svg></span><h4>Spin the Wheel</h4><p>Your own prize wheels, with 11 ready-made mixes and 6 styles, from a classic wheel to a slot reel and a party reel with a LUCKY WHEEL intro.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9a4 4 0 0 1 8 0"/><ellipse cx="12" cy="11" rx="9" ry="3"/><path d="M9 14l-2 5M15 14l2 5M12 14v6"/></svg></span><h4>Reset and save</h4><p>A UFO lifts you off the planet and a countdown starts. If nobody sends the save gift in time, it’s back to a million.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.5-2.2-.5-1.2.3-2.3 1.6-2.3H18a3 3 0 0 0 3-3c0-5.5-4-10.5-9-10.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span><h4>7 themes</h4><p>Nebula, Frozen, Inferno, Toxic, Golden, Cotton Candy and Deep Sea. The planet, sky, tool and screen all change.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></svg></span><h4>Your viewers on the planet</h4><p>Names show next to every action, and aliens and astronauts carrying viewers’ names pop up on the planet.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/></svg></span><h4>Test before you go LIVE</h4><p>Try any action or a full wheel spin from the menu, without a real gift.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="13" height="9" rx="1.5"/><rect x="17" y="4" width="4.5" height="9" rx="1"/><path d="M6 19h6M9 14v5"/></svg></span><h4>Wide or Tall</h4><p>Play in 16:9 or 9:16 and capture the window in TikTok LIVE Studio or OBS.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg></span><h4>Picks up where you left off</h4><p>Your planet saves as you play, so tomorrow’s stream starts where today’s ended.</p></div>
+    </div>
+  </section>
+
+  <!-- GET IT -->
+  <section class="gp-sec" id="get">
+    <div class="sec-head"><p class="eyebrow">Get it</p><h2>Want Vacuum the Nebula on your stream?</h2><p>The game unlocks with the Vacuum the Nebula role in our Discord and shows up in your launcher by itself. Choose what suits you.</p></div>
+    <div class="gp-choices">
+      <article class="gp-choice glass main">
+        <span class="gp-choice-tag">I want it</span>
+        <h3>Get the game</h3>
+        <ol class="gp-steps">
+          <li><b>Join our Discord.</b> That’s where the game’s role is given out, and where testers get it first.</li>
+          <li><b>Get the Vacuum the Nebula role.</b> How it’s handed out, and the price, are announced in the Discord at launch.</li>
+          <li><b>Sign in to the launcher with Discord.</b> The game appears in your Library. Press Play.</li>
+        </ol>
+        <div class="cta-row">
+          <a class="btn discord big" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M15 10.5h.01"/></svg>Get it on Discord</a>
+        </div>
+      </article>
+      <article class="gp-choice glass">
+        <span class="gp-choice-tag soft">Just looking</span>
+        <h3>Start with the free launcher</h3>
+        <p>Overlays, alert sounds and LIVE stats are free, with no game needed. Vacuum the Nebula shows on the launcher’s Games page, ready for when you want it.</p>
+        <div class="cta-row">
+          <a class="btn ghost big" href="https://github.com/tyzy-creator/nebula-arcade-test/releases/latest/download/Nebula-Arcade-Test-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download the launcher</a>
+        </div>
+        <p class="gp-small">Windows 10 and 11. Windows may warn you the first time: press <b>More info</b>, then <b>Run anyway</b>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- NEEDS -->
+  <section class="gp-sec gp-needs-wrap">
+    <div class="gp-needs glass">
+      <h2>What you need</h2>
+      <ul class="checks">
+        <li>A Windows 10 or 11 PC</li>
+        <li>The free Nebula Arcade launcher and a Discord account</li>
+        <li>Your TikTok username (TikFinity or BetterTok Desktop work too, but aren’t needed)</li>
+        <li>TikTok LIVE Studio or OBS to show the game on stream</li>
+        <li>Nothing else: no Steam and no other game to buy</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<div class="gp-lightbox" id="lightbox" hidden>
+  <button class="gp-lb-close" type="button" aria-label="Close">×</button>
+  <img alt="">
+</div>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span></a>
+      <p>Chat-powered games for TikTok LIVE.</p>
+    </div>
+    <div class="foot-col"><h4>Explore</h4><a href="../index.html#how">How it works</a><a href="../index.html#games">Games</a><a href="../index.html#launcher">Launcher</a><a href="../index.html#download">Download</a><a href="../index.html#faq">FAQ</a></div>
+    <div class="foot-col"><h4>Community</h4><a href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a><a href="../index.html#support">Get help</a></div>
+    <div class="foot-col"><h4>Legal</h4><a href="../terms.html">Terms of Service</a><a href="../privacy.html">Privacy Policy</a></div>
+  </div>
+  <p class="disclaimer">Nebula Arcade is an independent studio. Not affiliated with or endorsed by TikTok, ByteDance, TikFinity, BetterTok, Discord, Mojang or Microsoft. © 2026 Nebula Arcade.</p>
+</footer>
+
+<script src="../assets/stars.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/game.js"></script>
+</body>
+</html>

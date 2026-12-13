@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[TEST] Nebula Arcade · Chat-powered games for TikTok LIVE</title>
+<meta name="claude:search" content="The Nebula Arcade website: a dark purple, starry landing page for chat-powered TikTok LIVE games and a free Windows launcher. Visitors read how it works, see the first game Vacuum the Nebula (coming soon) and more coming-soon games, launcher features with screenshots, download the launcher, read an FAQ and reach support on Discord. A game studio site in the style of a neon space arcade.">
+<meta name="description" content="Nebula Arcade makes games your TikTok LIVE viewers control with gifts, likes and follows. One free Windows launcher for games, overlays, alert sounds and LIVE stats.">
+<meta property="og:title" content="Nebula Arcade · Chat-powered games for TikTok LIVE">
+<meta property="og:description" content="Games your viewers control with gifts, likes and follows. Free Windows launcher with overlays, alert sounds and LIVE stats.">
+<meta property="og:image" content="assets/img/live.jpg">
+<meta name="theme-color" content="#07040F">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="test-bar" role="note"><b>TEST SITE</b><span>For Developers and Beta Testers. Things here may be unfinished.</span><a href="https://tyzy-creator.github.io/nebula-arcade/">Go to the real site</a></div>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="hc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="pd" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#1C0E36"/><stop offset=".6" stop-color="#0A0418"/><stop offset="1" stop-color="#04020A"/></radialGradient>
+    <linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".45" stop-color="#FF5AC8"/><stop offset=".62" stop-color="#FFB8EE"/><stop offset="1" stop-color="#6F7BFF"/></linearGradient>
+    <linearGradient id="rb" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#B14CFF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 240 240">
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 1 228 120" fill="none" stroke="url(#rb)" stroke-width="12" opacity=".7"/></g>
+      <circle cx="120" cy="120" r="64" fill="url(#pd)" stroke="url(#hc)" stroke-width="8"/>
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="url(#rf)" stroke-width="13" stroke-linecap="round"/><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="#FFF0FB" stroke-width="4" stroke-linecap="round"/></g>
+    </symbol>
+    <linearGradient id="hzRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="hzBody" cx="50%" cy="8%" r="70%"><stop offset="0" stop-color="#1E0F3D"/><stop offset=".45" stop-color="#0B0520"/><stop offset="1" stop-color="#03010A"/></radialGradient>
+    <linearGradient id="hzRing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset=".2" stop-color="#6F7BFF"/><stop offset=".5" stop-color="#FF8BE0"/><stop offset=".8" stop-color="#B14CFF"/><stop offset="1" stop-color="#B14CFF" stop-opacity="0"/></linearGradient>
+    <filter id="hzBlur" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+</svg>
+
+<div class="space" aria-hidden="true"><div class="neb neb-a"></div><div class="neb neb-b"></div><div class="neb neb-c"></div><canvas id="sky"></canvas></div>
+
+<header class="site-head" id="top">
+  <a class="brand" href="#top" aria-label="Nebula Arcade home">
+    <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#games">Games</a>
+    <a href="#launcher">Launcher</a>
+    <a href="#faq">FAQ</a>
+    <a href="#support">Support</a>
+  </nav>
+  <div class="head-cta">
+    <a class="btn ghost small hide-sm" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a>
+    <a class="btn primary small" href="#download">Download</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Chat-powered games for TikTok LIVE</p>
+      <h1>Let your chat<br><span class="grad">take the controls.</span></h1>
+      <p class="lead">Nebula Arcade makes games your viewers control with gifts, likes and follows, right on stream. One free launcher runs it all: your games, on-screen overlays, alert sounds and your LIVE stats.</p>
+      <div class="cta-row">
+        <a class="btn primary big" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download the test launcher</a>
+        <a class="btn ghost big" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M15 10.5h.01"/></svg>Join the Discord</a>
+      </div>
+      <ul class="ticks">
+        <li>Free launcher</li><li>Discord sign-in</li><li>Connects straight to TikTok</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="shot-frame tilt"><img src="assets/img/live.jpg" alt="" width="1440" height="880"></div>
+      <div class="float-card fc-gift"><span class="fc-av">S</span><span><b>StarGazer</b> sent Galaxy</span><span class="fc-amt">1,000</span></div>
+      <div class="float-card fc-goal"><span class="fc-title">DIAMOND GOAL</span><span class="fc-bar"><span></span></span><span class="fc-num">720 / 1,000</span></div>
+      <div class="float-card fc-follow"><span class="fc-dot"></span>NovaKid followed · <b>+10s</b></div>
+    </div>
+    <svg class="horizon" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path d="M-200 300A1000 150 0 0 1 1800 300" transform="rotate(-6 800 300)" fill="none" stroke="url(#hzRing)" stroke-width="2" opacity=".8"/>
+      <circle cx="800" cy="1180" r="912" fill="none" stroke="url(#hzRim)" stroke-width="44" opacity=".45" filter="url(#hzBlur)"/>
+      <circle cx="800" cy="1180" r="900" fill="url(#hzBody)"/>
+      <circle cx="800" cy="1180" r="900" fill="none" stroke="url(#hzRim)" stroke-width="3"/>
+      <path d="M1800 300A1000 150 0 0 1 -200 300" transform="rotate(-6 800 300)" fill="none" stroke="url(#hzRing)" stroke-width="3"/>
+    </svg>
+  </section>
+
+  <div class="works-with" aria-label="Works with">
+    <span>Works with</span><b>TikTok LIVE Studio</b><b>OBS Studio</b><b>TikFinity</b><b>BetterTok Desktop</b><b>Spotify</b><b>Apple Music</b><b>SoundCloud</b>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="sec-head"><p class="eyebrow">How it works</p><h2>Three steps to a chat-powered stream</h2></div>
+    <ol class="steps">
+      <li class="step glass">
+        <span class="step-num">1</span>
+        <h3>Get a game</h3>
+        <p>Every game unlocks with a role in the Nebula Arcade Discord. No keys to copy, nothing to lose.</p>
+      </li>
+      <li class="step glass">
+        <span class="step-num">2</span>
+        <h3>Sign in to the launcher</h3>
+        <p>Download the free Windows launcher and sign in with Discord. Your games show up in your Library by themselves.</p>
+        <a class="mini-link" href="#download">Download the launcher →</a>
+      </li>
+      <li class="step glass">
+        <span class="step-num">3</span>
+        <h3>Go LIVE</h3>
+        <p>Start your stream. The launcher finds your LIVE from your TikTok username, so gifts, likes and follows start changing the game. TikFinity and BetterTok Desktop work too.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- GAMES -->
+  <section class="section" id="games">
+    <div class="sec-head"><p class="eyebrow">Games</p><h2>Our first game is almost here</h2><p>Vacuum the Nebula is the first Nebula Arcade game, and more are on the way. Join the Discord to hear the moment it drops, and to help test it before anyone else.</p></div>
+    <article class="game-feature glass linked" id="vacuum-the-nebula">
+      <div class="gf-art">
+        <picture>
+          <source srcset="assets/img/vacuum-the-nebula.webp" type="image/webp">
+          <img src="assets/img/vacuum-the-nebula.jpg" width="960" height="540" loading="lazy" alt="Vacuum the Nebula: a vacuum hose aimed at a glittering purple stardust field under a pink nebula sky with ringed planets and floating space rocks">
+        </picture>
+      </div>
+      <div class="gf-body">
+        <span class="pill">Coming soon</span>
+        <h3><a class="gf-link" href="games/vacuum-the-nebula.html">Vacuum the Nebula</a></h3>
+        <p>Clean 1,000,000 stardust off a tiny planet while your viewers decide how it goes. Gifts rain meteors, open black holes and set off a supernova that refills the whole planet. Others send cleaner drones, turbo suction and force fields to help you out.</p>
+        <ul class="gf-facts">
+          <li>Runs in the Nebula Arcade launcher</li>
+          <li>No Steam or other game needed</li>
+          <li>16 gift actions you can set up</li>
+          <li>Wide 16:9 or Tall 9:16</li>
+        </ul>
+        <a class="btn primary" href="games/vacuum-the-nebula.html">See the game<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+    <div class="game-grid two">
+      <div class="game-card glass soon"><div class="gc-art a2"><span class="q">?</span></div><div class="gc-body"><span class="pill">Coming soon</span><h3>Game two</h3><p>Likes and follows push you closer to the finish, or further away.</p></div></div>
+      <div class="game-card glass soon"><div class="gc-art a3"><span class="q">?</span></div><div class="gc-body"><span class="pill">Coming soon</span><h3>Game three</h3><p>One gift can save you. Another can send you back to the start.</p></div></div>
+    </div>
+    <div class="center"><a class="btn discord" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M15 10.5h.01"/></svg>Get notified in Discord</a></div>
+  </section>
+
+  <!-- LAUNCHER -->
+  <section class="section" id="launcher">
+    <div class="sec-head"><p class="eyebrow">The launcher</p><h2>Everything for your stream, in one place</h2><p>It’s free, and it’s useful before you own a single game.</p></div>
+
+    <div class="feature-row">
+      <div class="fr-copy">
+        <h3>Your LIVE, as it happens</h3>
+        <p>Viewers, diamonds, gifts, likes and new followers, live, compared with the same point in your last stream. Every stream is saved with its chart, top gifts and supporters, so you can see what works.</p>
+        <ul class="checks"><li>Live chart and stream goals</li><li>Analytics for 7, 30 and 90 days, with a heat map of your best hours</li><li>Supporter leaderboard with new, returning and loyal viewers</li><li>Stream history with notes, tags and export</li></ul>
+      </div>
+      <div class="shot-frame"><img src="assets/img/analytics.jpg" alt="The LIVE Analytics page in the launcher, with diamonds, followers and a trend chart" width="1440" height="880" loading="lazy"></div>
+    </div>
+
+    <div class="feature-row flip">
+      <div class="fr-copy">
+        <h3>Overlays you paste into TikTok LIVE Studio</h3>
+        <p>Pick a widget, choose from 11 themes and several layouts, and copy its link into LIVE Studio (Add source, then Link) or OBS. Change a setting and it updates on stream right away.</p>
+        <ul class="checks"><li>Top gift and top streak cards that play the gift’s TikTok animation</li><li>Goals, gift challenges and a coin jar that fills with real gift pictures</li><li>A timer that counts down or up, with your own rules for what adds or takes away time</li><li>Leaderboards, alerts, latest follower, latest gift, song requests and social handles</li></ul>
+      </div>
+      <div class="shot-frame"><img src="assets/img/overlays.jpg" alt="The Overlays page, editing a goal bar with a live preview and a copyable link" width="1440" height="880" loading="lazy"></div>
+    </div>
+
+    <div class="feature-row">
+      <div class="fr-copy">
+        <h3>Alert sounds for every gift</h3>
+        <p>Play a sound when someone follows, shares, taps likes or sends a gift, and give your favorite gifts their own. Pick from MyInstants’ popular sounds or your own files, and choose how long each one plays.</p>
+        <ul class="checks"><li>Search MyInstants and use a sound in one click</li><li>Drag and drop your own sounds</li><li>Once per combo, or once for every gift in it</li><li>Gift list sorted by coins, always matching TikTok’s current gifts</li></ul>
+      </div>
+      <div class="shot-frame"><img src="assets/img/sounds.jpg" alt="The Sounds page with follow, share, likes and gift sounds" width="1440" height="880" loading="lazy"></div>
+    </div>
+
+    <div class="mini-grid">
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><h4>No extra app needed</h4><p>Connects to your LIVE with your username. Using TikFinity or BetterTok too? Each gift still counts once.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg></span><h4>Updates in one click</h4><p>New versions download in the background. Press Restart to update.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h4>Discord sign-in</h4><p>Your games follow your Discord account to any PC.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h4>Test before you go LIVE</h4><p>Send test gifts, follows and chat to check overlays and sounds.</p></div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="section" id="download">
+    <div class="download glass">
+      <svg class="dl-mark" aria-hidden="true"><use href="#mark"/></svg>
+      <div class="dl-copy">
+        <h2>Get Nebula Arcade Test</h2>
+        <p>The test version of the launcher, for the <b>Developer</b> and <b>Beta Tester</b> roles in our Discord. It installs next to the regular Nebula Arcade and doesn’t change it. Sign in with Discord to open it; you still need each game’s own role to play that game.</p>
+        <div class="cta-row">
+          <a class="btn primary big" href="https://github.com/tyzy-creator/nebula-arcade-test/releases/latest/download/Nebula-Arcade-Test-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download for Windows</a>
+          <a class="btn ghost big" href="https://github.com/tyzy-creator/nebula-arcade-test/releases/latest/download/Nebula-Arcade-Test-Portable.exe">Portable test version</a>
+        </div>
+        <p class="note"><b>First time opening it?</b> Windows may show “Windows protected your PC” because the launcher is new. Press <b>More info</b>, then <b>Run anyway</b>. After that, the launcher keeps itself up to date.</p>
+        <p class="small"><a href="https://github.com/tyzy-creator/nebula-arcade-test/releases" target="_blank" rel="noopener">All test versions and what changed</a> · Not a tester? <a href="https://tyzy-creator.github.io/nebula-arcade/#download">Get the regular launcher</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" id="team">
+    <div class="sec-head"><p class="eyebrow">Team</p><h2>Made by a streamer</h2></div>
+    <div class="team glass">
+      <span class="team-av">T</span>
+      <div>
+        <h3>tyzy <span class="role">Founder</span></h3>
+        <p>Nebula Arcade is made by tyzy, a TikTok LIVE streamer making the games they want to play on their own stream. Questions, bugs and ideas go straight to tyzy in the Discord.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="sec-head"><p class="eyebrow">FAQ</p><h2>Questions</h2></div>
+    <div class="faq">
+      <details><summary>What is Nebula Arcade?</summary><p>Games your TikTok LIVE viewers control with gifts, likes and follows, plus a free Windows launcher that runs them, along with overlays, alert sounds and your LIVE stats.</p></details>
+      <details><summary>What do I need?</summary><p>A Windows 10 or 11 PC, a Discord account and your TikTok username. TikFinity or BetterTok Desktop are optional. Some games also need a game you own, like Minecraft Java Edition or a game on Steam. Each game’s card will say.</p></details>
+      <details><summary>Does it work with TikFinity or BetterTok?</summary><p>Yes, but you don’t need either one. The launcher connects to your LIVE by itself, with viewer names and pictures. It also listens to TikFinity and BetterTok Desktop, and if more than one is running, each gift is still counted once. BetterTok needs its desktop app open.</p></details>
+      <details><summary>How do I get a game?</summary><p>Our first game, <a href="games/vacuum-the-nebula.html">Vacuum the Nebula</a>, is coming soon. Each game has its own page, and each one unlocks with a role in our Discord. Once you have the role, press Refresh my games in the launcher and it appears in your Library.</p></details>
+      <details><summary>Is the launcher free?</summary><p>Yes. The launcher, overlays, alert sounds and LIVE stats are all free.</p></details>
+      <details><summary>Can viewers request songs?</summary><p>Yes. Viewers type !sr and a song name in chat. It works with Spotify (Premium, with your own free developer app), Apple Music through the Cider app, or SoundCloud. You choose who can request, how many songs each, and the longest song allowed.</p></details>
+      <details><summary>Do the overlays work in TikTok LIVE Studio?</summary><p>Yes. Copy an overlay’s link and add it in LIVE Studio with Add source, then Link. They also work in OBS as a Browser source. Keep the launcher open while you stream.</p></details>
+      <details><summary>Why does Windows warn me when I open it?</summary><p>New apps that aren’t widely downloaded yet get a SmartScreen warning. Press More info, then Run anyway. You only see it the first time.</p></details>
+      <details><summary>How do updates work?</summary><p>The launcher checks for a new version by itself and downloads it in the background. When it’s ready, press Restart to update. It closes for a few seconds and opens again on the new version.</p></details>
+      <details><summary>Can I use it on more than one PC?</summary><p>Yes. Sign in with the same Discord account and your games unlock there too.</p></details>
+      <details><summary>Is Nebula Arcade part of TikTok?</summary><p>No. Nebula Arcade is an independent studio and isn’t affiliated with TikTok, ByteDance, TikFinity, BetterTok, Discord, Mojang or Microsoft.</p></details>
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section class="section" id="support">
+    <div class="sec-head"><p class="eyebrow">Support</p><h2>Need a hand?</h2><p>Support happens in our Discord, where you can talk to a real person.</p></div>
+    <div class="support-grid">
+      <a class="sup glass" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.4M12 17h.01"/></svg></span><h3>Get help</h3><p>Stuck setting something up? Ask in the Discord.</p></a>
+      <a class="sup glass" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8a4 4 0 0 1 8 0v7a4 4 0 0 1-8 0zM4 13h4M16 13h4M5 7l3 2M19 7l-3 2M5 19l3-2M19 19l-3-2"/></svg></span><h3>Report a bug</h3><p>Tell us what happened and what you expected.</p></a>
+      <a class="sup glass" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span><h3>Suggest something</h3><p>Got an idea for a game or the launcher? We’d love it.</p></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="brand" href="#top"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span></a>
+      <p>Chat-powered games for TikTok LIVE.</p>
+    </div>
+    <div class="foot-col"><h4>Explore</h4><a href="#how">How it works</a><a href="#games">Games</a><a href="#launcher">Launcher</a><a href="#download">Download</a><a href="#faq">FAQ</a></div>
+    <div class="foot-col"><h4>Community</h4><a href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a><a href="#support">Get help</a></div>
+    <div class="foot-col"><h4>Legal</h4><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></div>
+  </div>
+  <p class="disclaimer">Nebula Arcade is an independent studio. Not affiliated with or endorsed by TikTok, ByteDance, TikFinity, BetterTok, Discord, Mojang or Microsoft. © 2026 Nebula Arcade.</p>
+</footer>
+
+<script src="assets/stars.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
