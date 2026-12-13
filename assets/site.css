@@ -429,3 +429,11 @@ h1, h2, h3 { color: #fff; }
 .ag-more p { margin: 0; color: var(--muted); max-width: 560px; }
 .center.gap { gap: 12px; flex-wrap: wrap; }
 @media (max-width: 560px) { .ag-tools { padding: 12px; } .ag-chip { height: 38px; font-size: 13.5px; } .ag-more { padding: 20px; } }
+
+/* Game page: six action cards and the Cargo and stars card (game 2.0) */
+.gp-act.cargo::before { background: linear-gradient(180deg, #3FA9FF, #FFC857); }
+.gp-act.cargo .gp-chips li { background: rgba(63,169,255,.1); border-color: rgba(63,169,255,.3); }
+.gp-act.cargo .gp-chips li.bad { background: rgba(255,90,122,.1); border-color: rgba(255,90,122,.3); }
+.gp-acts .gp-act.big { grid-column: 1 / -1; }
+@media (max-width: 1020px) { .gp-acts .gp-act.big { grid-column: span 1; } }
+@media (max-width: 860px) { .gp-acts .gp-act.big { grid-column: auto; } }
