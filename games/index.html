@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[TEST] All games · Nebula Arcade</title>
+<meta name="claude:search" content="All Nebula Arcade games for TikTok LIVE in one list, with a search box for the game name and buttons to filter by game type.">
+<meta name="description" content="Every Nebula Arcade game for TikTok LIVE in one place. Search by name or filter by type.">
+<meta property="og:title" content="All games · Nebula Arcade">
+<meta property="og:description" content="Every Nebula Arcade game for TikTok LIVE in one place. Search by name or filter by type.">
+<meta property="og:image" content="../assets/img/vacuum-the-nebula.jpg">
+<meta name="theme-color" content="#07040F">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="game-page all-games-page">
+<div class="test-tag" aria-hidden="true">TEST SITE</div>
+<div class="test-bar" role="note"><b>TEST SITE</b><span>For Developers and Beta Testers. Things here may be unfinished.</span><a href="https://tyzy-creator.github.io/nebula-arcade/">Go to the real site</a></div>
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="hc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="pd" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#1C0E36"/><stop offset=".6" stop-color="#0A0418"/><stop offset="1" stop-color="#04020A"/></radialGradient>
+    <linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".45" stop-color="#FF5AC8"/><stop offset=".62" stop-color="#FFB8EE"/><stop offset="1" stop-color="#6F7BFF"/></linearGradient>
+    <linearGradient id="rb" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#B14CFF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 240 240">
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 1 228 120" fill="none" stroke="url(#rb)" stroke-width="12" opacity=".7"/></g>
+      <circle cx="120" cy="120" r="64" fill="url(#pd)" stroke="url(#hc)" stroke-width="8"/>
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="url(#rf)" stroke-width="13" stroke-linecap="round"/><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="#FFF0FB" stroke-width="4" stroke-linecap="round"/></g>
+    </symbol>
+    <linearGradient id="hzRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="hzBody" cx="50%" cy="8%" r="70%"><stop offset="0" stop-color="#1E0F3D"/><stop offset=".45" stop-color="#0B0520"/><stop offset="1" stop-color="#03010A"/></radialGradient>
+    <linearGradient id="hzRing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset=".2" stop-color="#6F7BFF"/><stop offset=".5" stop-color="#FF8BE0"/><stop offset=".8" stop-color="#B14CFF"/><stop offset="1" stop-color="#B14CFF" stop-opacity="0"/></linearGradient>
+    <filter id="hzBlur" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+</svg>
+
+<div class="space" aria-hidden="true"><div class="neb neb-a"></div><div class="neb neb-b"></div><div class="neb neb-c"></div><canvas id="sky"></canvas></div>
+
+<header class="site-head" id="top">
+  <a class="brand" href="../index.html" aria-label="Nebula Arcade home">
+    <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="../index.html#how">How it works</a>
+    <a href="../index.html#games" aria-current="page">Games</a>
+    <a href="../index.html#launcher">Launcher</a>
+    <a href="../index.html#faq">FAQ</a>
+    <a href="../index.html#support">Support</a>
+  </nav>
+  <div class="head-cta">
+    <a class="btn ghost small hide-sm" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a>
+    <a class="btn primary small" href="../index.html#download">Download</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="ag">
+  <a class="gp-back" href="../index.html#games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Home</a>
+  <div class="sec-head ag-head">
+    <p class="eyebrow">Games</p>
+    <h1>All games</h1>
+    <p>Every Nebula Arcade game in one place. Search by name, or pick a type.</p>
+  </div>
+
+  <div class="ag-tools glass" role="search">
+    <div class="ag-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <label class="sr-only" for="agSearch">Search games by name</label>
+      <input id="agSearch" type="search" placeholder="Search games by name" autocomplete="off" spellcheck="false">
+      <button class="ag-clear" id="agClear" type="button" aria-label="Clear the search" hidden>×</button>
+    </div>
+    <div class="ag-types" id="agTypes" role="group" aria-label="Filter by game type"></div>
+  </div>
+  <p class="ag-count" id="agCount" aria-live="polite">1 game</p>
+
+  <div class="ag-grid" id="agGrid">
+    <a class="ag-card glass" href="vacuum-the-nebula.html" data-name="Vacuum the Nebula" data-type="original" data-keywords="space vacuum stardust nebula mars uranus planets">
+      <div class="ag-art">
+        <picture><source srcset="../assets/img/vacuum-the-nebula.webp" type="image/webp"><img src="../assets/img/vacuum-the-nebula.jpg" width="960" height="540" alt="Vacuum the Nebula: a vacuum hose aimed at a glittering purple stardust field under a pink nebula sky"></picture>
+        <span class="pill">Coming soon</span>
+      </div>
+      <div class="ag-body">
+        <span class="ag-type">Nebula Arcade original</span>
+        <h2>Vacuum the Nebula</h2>
+        <p>Clean the stardust off three planets while your viewers decide how it goes: gifts rain meteors, open black holes and call in a UFO, while others send cleaner drones and turbo suction.</p>
+        <ul class="ag-facts"><li>3 planets</li><li>Runs in the launcher</li><li>Wide 16:9 or Tall 9:16</li></ul>
+        <span class="ag-go">See the game<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+  </div>
+
+  <div class="ag-empty glass" id="agEmpty" hidden>
+    <h2>No games match</h2>
+    <p>Try another name, or show every type.</p>
+    <button class="btn ghost small" id="agReset" type="button">Show all games</button>
+  </div>
+
+  <div class="ag-more glass">
+    <div>
+      <h2>More games are on the way</h2>
+      <p>Join the Discord to hear the moment a new game drops, and to help test it before anyone else.</p>
+    </div>
+    <a class="btn discord" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M15 10.5h.01"/></svg>Get notified in Discord</a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span></a>
+      <p>Chat-powered games for TikTok LIVE.</p>
+    </div>
+    <div class="foot-col"><h4>Explore</h4><a href="../index.html#how">How it works</a><a href="../index.html#games">Games</a><a href="index.html">All games</a><a href="../index.html#launcher">Launcher</a><a href="../index.html#download">Download</a><a href="../index.html#faq">FAQ</a></div>
+    <div class="foot-col"><h4>Community</h4><a href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a><a href="../index.html#support">Get help</a></div>
+    <div class="foot-col"><h4>Legal</h4><a href="../terms.html">Terms of Service</a><a href="../privacy.html">Privacy Policy</a></div>
+  </div>
+  <p class="disclaimer">Nebula Arcade is an independent studio. Not affiliated with or endorsed by TikTok, ByteDance, TikFinity, BetterTok, Discord, Mojang or Microsoft. © 2026 Nebula Arcade.</p>
+</footer>
+
+<script src="../assets/stars.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/all-games.js"></script>
+</body>
+</html>
