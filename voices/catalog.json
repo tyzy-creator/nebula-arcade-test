@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "updated": "2026-12-14T05:19:41.363Z",
+ "voices": [
+  {
+   "id": "vmxmtphrm89fd61",
+   "name": "Mortal Kombat",
+   "tab": "Narrators & Announcers",
+   "about": "",
+   "lang": "en",
+   "sha256": "491d637ded1672021e9149dec56ba9129ed0fb1427de40370c34b4e16212d3c6",
+   "bytes": 484752,
+   "addedBy": "tyzy",
+   "added": "2026-12-14T05:19:41.363Z"
+  }
+ ]
+}
