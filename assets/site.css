@@ -448,3 +448,4 @@ h1, h2, h3 { color: #fff; }
 .tt-card blockquote > section { text-align: center; }
 .tt-card blockquote > section a { display: inline-block; padding: 14px 18px; color: #D2A6FF; font-weight: 700; }
 @media (max-width: 760px) { .team-links { justify-content: center; } }
+.tt-frame { display: block; width: 100%; max-width: 520px; height: 190px; margin: 0 auto; border: 0; border-radius: 18px; background: #fff; box-shadow: 0 0 30px rgba(177,76,255,.25); }

@@ -282,7 +282,21 @@
 // TikTok's own profile card for @tyzyplays, loaded when the Team section comes near the screen.
 (function () {
   var box = document.getElementById('ttCard'); if (!box) return;
-  function load() { if (load.done) return; load.done = true; var s = document.createElement('script'); s.async = true; s.src = 'https://www.tiktok.com/embed.js'; document.body.appendChild(s); }
+  // If TikTok's script can't draw the card (some browsers block it), show TikTok's profile card page directly.
+  function fallback() {
+    if (box.querySelector('iframe')) return;
+    var f = document.createElement('iframe');
+    f.className = 'tt-frame'; f.title = 'tyzy on TikTok'; f.loading = 'lazy';
+    f.src = 'https://www.tiktok.com/embed/@tyzyplays';
+    f.setAttribute('allow', 'encrypted-media; fullscreen');
+    box.textContent = ''; box.appendChild(f);
+  }
+  function load() {
+    if (load.done) return; load.done = true;
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.tiktok.com/embed.js';
+    s.onerror = fallback; document.body.appendChild(s);
+    setTimeout(fallback, 7000);
+  }
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '600px' }); io.observe(box); } else load();
 })();
 </script>
