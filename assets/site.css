@@ -437,3 +437,14 @@ h1, h2, h3 { color: #fff; }
 .gp-acts .gp-act.big { grid-column: 1 / -1; }
 @media (max-width: 1020px) { .gp-acts .gp-act.big { grid-column: span 1; } }
 @media (max-width: 860px) { .gp-acts .gp-act.big { grid-column: auto; } }
+
+/* TikTok profile card (Team) */
+.team-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.live-dot { width: 9px; height: 9px; border-radius: 50%; background: #FF3B5C; box-shadow: 0 0 0 0 rgba(255,59,92,.7); animation: livePulse 1.6s infinite; margin-right: 2px; }
+@keyframes livePulse { 0% { box-shadow: 0 0 0 0 rgba(255,59,92,.7); } 70% { box-shadow: 0 0 0 9px rgba(255,59,92,0); } 100% { box-shadow: 0 0 0 0 rgba(255,59,92,0); } }
+@media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
+.tt-card { max-width: 760px; margin: 18px auto 0; display: flex; justify-content: center; }
+.tt-card .tiktok-embed { margin: 0 !important; width: 100%; border-radius: 18px; overflow: hidden; }
+.tt-card blockquote > section { text-align: center; }
+.tt-card blockquote > section a { display: inline-block; padding: 14px 18px; color: #D2A6FF; font-weight: 700; }
+@media (max-width: 760px) { .team-links { justify-content: center; } }

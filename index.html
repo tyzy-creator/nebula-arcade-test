@@ -222,7 +222,14 @@
       <div>
         <h3>tyzy <span class="role">Founder</span></h3>
         <p>Nebula Arcade is made by tyzy, a TikTok LIVE streamer making the games they want to play on their own stream. Questions, bugs and ideas go straight to tyzy in the Discord.</p>
+        <div class="team-links">
+          <a class="btn primary small" href="https://www.tiktok.com/@tyzyplays/live" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Watch tyzy LIVE</a>
+          <a class="btn ghost small" href="https://www.tiktok.com/@tyzyplays" target="_blank" rel="noopener">@tyzyplays on TikTok</a>
+        </div>
       </div>
+    </div>
+    <div class="tt-card" id="ttCard">
+      <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@tyzyplays" data-unique-id="tyzyplays" data-embed-type="creator" style="max-width:780px;min-width:288px;"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@tyzyplays?refer=creator_embed">@tyzyplays</a></section></blockquote>
     </div>
   </section>
 
@@ -271,5 +278,13 @@
 
 <script src="assets/stars.js"></script>
 <script src="assets/site.js"></script>
+<script>
+// TikTok's own profile card for @tyzyplays, loaded when the Team section comes near the screen.
+(function () {
+  var box = document.getElementById('ttCard'); if (!box) return;
+  function load() { if (load.done) return; load.done = true; var s = document.createElement('script'); s.async = true; s.src = 'https://www.tiktok.com/embed.js'; document.body.appendChild(s); }
+  if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '600px' }); io.observe(box); } else load();
+})();
+</script>
 </body>
 </html>
