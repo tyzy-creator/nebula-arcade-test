@@ -443,9 +443,9 @@ h1, h2, h3 { color: #fff; }
 .live-dot { width: 9px; height: 9px; border-radius: 50%; background: #FF3B5C; box-shadow: 0 0 0 0 rgba(255,59,92,.7); animation: livePulse 1.6s infinite; margin-right: 2px; }
 @keyframes livePulse { 0% { box-shadow: 0 0 0 0 rgba(255,59,92,.7); } 70% { box-shadow: 0 0 0 9px rgba(255,59,92,0); } 100% { box-shadow: 0 0 0 0 rgba(255,59,92,0); } }
 @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
-.tt-card { max-width: 760px; margin: 18px auto 0; display: flex; justify-content: center; }
+.tt-card { max-width: 760px; margin: 18px auto 0; }
 .tt-card .tiktok-embed { margin: 0 !important; width: 100%; border-radius: 18px; overflow: hidden; }
 .tt-card blockquote > section { text-align: center; }
 .tt-card blockquote > section a { display: inline-block; padding: 14px 18px; color: #D2A6FF; font-weight: 700; }
 @media (max-width: 760px) { .team-links { justify-content: center; } }
-.tt-frame { display: block; width: 100%; max-width: 520px; height: 190px; margin: 0 auto; border: 0; border-radius: 18px; background: #fff; box-shadow: 0 0 30px rgba(177,76,255,.25); }
+.tt-frame { display: block; width: 100%; max-width: 520px; height: 200px; margin: 0 auto; border: 0; border-radius: 18px; background: #fff; box-shadow: 0 0 30px rgba(177,76,255,.25); }

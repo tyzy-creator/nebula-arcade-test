@@ -288,7 +288,7 @@
     var f = document.createElement('iframe');
     f.className = 'tt-frame'; f.title = 'tyzy on TikTok'; f.loading = 'lazy';
     f.src = 'https://www.tiktok.com/embed/@tyzyplays';
-    f.setAttribute('allow', 'encrypted-media; fullscreen');
+    f.setAttribute('allow', 'encrypted-media; fullscreen'); f.setAttribute('scrolling', 'no');
     box.textContent = ''; box.appendChild(f);
   }
   function load() {
