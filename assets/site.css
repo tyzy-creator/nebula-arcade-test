@@ -477,3 +477,29 @@ h1, h2, h3 { color: #fff; }
 .gp-new-note { margin: 18px auto 0; text-align: center; color: var(--muted); }
 .gp-new-note b { color: #fff; }
 @media (max-width: 760px) { .gp-new { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Word Nebula, Dec 2026 ---------- */
+.game-feature.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+.game-feature.flip .gf-art { order: 2; }
+.game-feature.flip .gf-art img { object-position: 22% center; }
+.game-feature.flip .gf-art::after { background: linear-gradient(270deg, transparent 72%, rgba(9,5,22,.55)); }
+@media (max-width: 1020px) { .game-feature.flip { grid-template-columns: minmax(0, 1fr); } .game-feature.flip .gf-art { order: 0; } .game-feature.flip .gf-art::after { background: linear-gradient(180deg, transparent 75%, rgba(9,5,22,.5)); } }
+.steps.wn-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.steps.wn-steps .step p b { color: #fff; }
+@media (max-width: 1020px) { .steps.wn-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .steps.wn-steps { grid-template-columns: minmax(0, 1fr); } }
+.wn-setup { max-width: 860px; margin: 0 auto; padding: 8px 10px; overflow-x: auto; }
+.wn-setup table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.wn-setup th { text-align: left; padding: 12px 14px; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid rgba(196,181,253,.2); }
+.wn-setup td { padding: 11px 14px; border-bottom: 1px solid rgba(196,181,253,.1); color: #E2D9FF; }
+.wn-setup tr:last-child td { border-bottom: 0; }
+.wn-setup td:first-child { font-weight: 700; color: #fff; white-space: nowrap; width: 34%; }
+.wn-setup td.g, .wn-setup td.b, .wn-setup td.gold { position: relative; padding-left: 30px; }
+.wn-setup td.g::before, .wn-setup td.b::before, .wn-setup td.gold::before { content: ''; position: absolute; left: 12px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; }
+.wn-setup td.g::before { background: #3BE38A; box-shadow: 0 0 8px #3BE38A; }
+.wn-setup td.b::before { background: #FF5A7A; box-shadow: 0 0 8px #FF5A7A; }
+.wn-setup td.gold::before { background: #FFC857; box-shadow: 0 0 8px #FFC857; }
+.wn-settings .checks { margin-top: 6px; }
+.wn-settings .checks b { color: #fff; }
+.wn-shot img { display: block; width: 100%; height: auto; }
+.gp-act .gp-chips + p, .gp-act p + .gp-chips { margin-top: 10px; }

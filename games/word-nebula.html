@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>[TEST] Word Nebula · Nebula Arcade</title>
+<meta name="claude:search" content="Game page for Word Nebula, the Nebula Arcade word game for TikTok LIVE where the whole chat guesses a five-letter word together: picture gallery, how a word plays out (chat votes, the streamer's countdown, the top word goes in, green and yellow letters), priority guesses, gift hints (remove wrong letters, yellow letter, green letter), what viewers can do, the ready-made gift setup, settings, features, FAQ, what you need, and how to get the game through the Nebula Arcade Discord or Star Pass.">
+<meta name="description" content="Word Nebula: your TikTok LIVE chat guesses the five-letter word together. Viewers vote by typing words, the top word goes in when your countdown ends, and gifts buy hints, priority guesses and chaos. Unlimited words.">
+<meta property="og:title" content="Word Nebula · Nebula Arcade">
+<meta property="og:description" content="Your whole chat guesses the five-letter word together. Votes, a countdown you pick, gift hints and priority guesses. Unlimited words.">
+<meta property="og:image" content="../assets/img/games/word-nebula/voting.jpg">
+<meta name="theme-color" content="#07040F">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="game-page">
+<div class="test-tag" aria-hidden="true">TEST SITE</div>
+<div class="test-bar" role="note"><b>TEST SITE</b><span>For Developers and Beta Testers. Things here may be unfinished.</span><a href="https://tyzy-creator.github.io/nebula-arcade/">Go to the real site</a></div>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="hc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="pd" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#1C0E36"/><stop offset=".6" stop-color="#0A0418"/><stop offset="1" stop-color="#04020A"/></radialGradient>
+    <linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".45" stop-color="#FF5AC8"/><stop offset=".62" stop-color="#FFB8EE"/><stop offset="1" stop-color="#6F7BFF"/></linearGradient>
+    <linearGradient id="rb" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#B14CFF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 240 240">
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 1 228 120" fill="none" stroke="url(#rb)" stroke-width="12" opacity=".7"/></g>
+      <circle cx="120" cy="120" r="64" fill="url(#pd)" stroke="url(#hc)" stroke-width="8"/>
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="url(#rf)" stroke-width="13" stroke-linecap="round"/><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="#FFF0FB" stroke-width="4" stroke-linecap="round"/></g>
+    </symbol>
+    <linearGradient id="hzRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="hzBody" cx="50%" cy="8%" r="70%"><stop offset="0" stop-color="#1E0F3D"/><stop offset=".45" stop-color="#0B0520"/><stop offset="1" stop-color="#03010A"/></radialGradient>
+    <linearGradient id="hzRing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset=".2" stop-color="#6F7BFF"/><stop offset=".5" stop-color="#FF8BE0"/><stop offset=".8" stop-color="#B14CFF"/><stop offset="1" stop-color="#B14CFF" stop-opacity="0"/></linearGradient>
+    <filter id="hzBlur" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+</svg>
+<div class="space" aria-hidden="true"><div class="neb neb-a"></div><div class="neb neb-b"></div><div class="neb neb-c"></div><canvas id="sky"></canvas></div>
+
+<header class="site-head" id="top">
+  <a class="brand" href="../index.html" aria-label="Nebula Arcade home">
+    <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="../index.html#how">How it works</a>
+    <a href="../index.html#games" aria-current="page">Games</a>
+    <a href="../index.html#launcher">Launcher</a>
+    <a href="../index.html#faq">FAQ</a>
+    <a href="../index.html#support">Support</a>
+  </nav>
+  <div class="head-cta">
+    <a class="btn ghost small hide-sm" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a>
+    <a class="btn primary small" href="../index.html#download">Download</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="gp">
+  <a class="gp-back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All games</a>
+
+  <!-- TOP: pictures + get box -->
+  <section class="gp-top">
+    <div class="gp-gallery" id="gallery" aria-roledescription="carousel" aria-label="Word Nebula pictures">
+      <div class="gp-stage shot-frame">
+          <figure class="gp-slide on" data-i="0"><picture><source srcset="../assets/img/games/word-nebula/cover.webp" type="image/webp"><img src="../assets/img/games/word-nebula/cover.jpg" width="1280" height="720" alt="Word Nebula: the title next to a board with CRANE, SPACE and the solved word COMET, and viewers voting in chat"></picture><figcaption>Word Nebula: your chat guesses the word, together</figcaption></figure>
+          <figure class="gp-slide" data-i="1" hidden><picture><source srcset="../assets/img/games/word-nebula/voting.webp" type="image/webp"><img src="../assets/img/games/word-nebula/voting.jpg" width="1280" height="720" loading="lazy" alt="Chat votes for PLAID, PLANK and FLANK, the top word glowing on the board, the countdown at 12 and gift pop-ups on the left"></picture><figcaption>Chat votes: one vote each, the top word goes in at zero</figcaption></figure>
+          <figure class="gp-slide" data-i="2" hidden><picture><source srcset="../assets/img/games/word-nebula/priority.webp" type="image/webp"><img src="../assets/img/games/word-nebula/priority.jpg" width="1280" height="720" loading="lazy" alt="A gold priority banner with the viewer’s name, a timer bar and a mistyped word to try again"></picture><figcaption>A Doughnut gives one viewer the priority guess</figcaption></figure>
+          <figure class="gp-slide" data-i="3" hidden><picture><source srcset="../assets/img/games/word-nebula/solved.webp" type="image/webp"><img src="../assets/img/games/word-nebula/solved.jpg" width="1280" height="720" loading="lazy" alt="SOLVED 3/6 with confetti, points for the solver and the Top solvers leaderboard"></picture><figcaption>Solved! Everyone who voted for it scores</figcaption></figure>
+          <figure class="gp-slide" data-i="4" hidden><picture><source srcset="../assets/img/games/word-nebula/fog.webp" type="image/webp"><img src="../assets/img/games/word-nebula/fog.jpg" width="1280" height="720" loading="lazy" alt="Fog over the board: the tiles, keyboard and clues lose their colors while chat votes for SPORE"></picture><figcaption>Fog hides every color for a while</figcaption></figure>
+          <figure class="gp-slide" data-i="5" hidden><picture><source srcset="../assets/img/games/word-nebula/lost.webp" type="image/webp"><img src="../assets/img/games/word-nebula/lost.jpg" width="1280" height="720" loading="lazy" alt="The word was QUIRK: four guesses on the board and a countdown to the next word"></picture><figcaption>Out of guesses: the word is shown, and a new one starts</figcaption></figure>
+          <figure class="gp-slide" data-i="6" hidden><picture><source srcset="../assets/img/games/word-nebula/tall.webp" type="image/webp"><img src="../assets/img/games/word-nebula/tall.jpg" width="1280" height="720" loading="lazy" alt="Two phone-shaped screenshots of the game in Tall 9:16: voting, and a priority guess"></picture><figcaption>Tall 9:16, made for phone screens</figcaption></figure>
+          <figure class="gp-slide" data-i="7" hidden><picture><source srcset="../assets/img/games/word-nebula/settings.webp" type="image/webp"><img src="../assets/img/games/word-nebula/settings.jpg" width="1280" height="720" loading="lazy" alt="The game menu with countdown, guesses per word, how chat votes, hard mode, colors, sound and blocked words"></picture><figcaption>Pick your countdown and more with Esc</figcaption></figure>
+        <button class="gp-arrow prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="gp-arrow next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <span class="gp-count" aria-live="polite">1 / 8</span>
+      </div>
+      <p class="gp-cap" aria-hidden="true">Word Nebula: your chat guesses the word, together</p>
+      <div class="gp-thumbs" role="group" aria-label="Choose a picture">
+          <button class="gp-thumb on" type="button" data-i="0" aria-label="Show picture 1: Word Nebula: your chat guesses the word, together" aria-current="true"><img src="../assets/img/games/word-nebula/cover.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/cover.jpg'" width="160" height="90" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="1" aria-label="Show picture 2: Chat votes: one vote each, the top word goes in at zero"><img src="../assets/img/games/word-nebula/voting.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/voting.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="2" aria-label="Show picture 3: A Doughnut gives one viewer the priority guess"><img src="../assets/img/games/word-nebula/priority.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/priority.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="3" aria-label="Show picture 4: Solved! Everyone who voted for it scores"><img src="../assets/img/games/word-nebula/solved.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/solved.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="4" aria-label="Show picture 5: Fog hides every color for a while"><img src="../assets/img/games/word-nebula/fog.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/fog.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="5" aria-label="Show picture 6: Out of guesses: the word is shown, and a new one starts"><img src="../assets/img/games/word-nebula/lost.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/lost.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="6" aria-label="Show picture 7: Tall 9:16, made for phone screens"><img src="../assets/img/games/word-nebula/tall.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/tall.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="7" aria-label="Show picture 8: Pick your countdown and more with Esc"><img src="../assets/img/games/word-nebula/settings.webp" onerror="this.onerror=null;this.src='../assets/img/games/word-nebula/settings.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+      </div>
+    </div>
+
+    <aside class="gp-box glass" aria-labelledby="gameName">
+      <span class="pill">Coming soon</span><span class="pill new">New game</span>
+      <h1 id="gameName">Word Nebula</h1>
+      <p class="gp-tag">Your whole chat guesses the five-letter word together. Gifts buy hints, priority guesses and chaos.</p>
+      <dl class="gp-facts">
+        <div><dt>Type</dt><dd>Chat-voted word game</dd></div>
+        <div><dt>Words</dt><dd>Unlimited: a new word every round, 1,900+ secret words</dd></div>
+        <div><dt>Runs in</dt><dd>The Nebula Arcade launcher (Windows 10 and 11)</dd></div>
+        <div><dt>Works with</dt><dd>Your TikTok LIVE directly, or TikFinity or BetterTok Desktop</dd></div>
+        <div><dt>Screen</dt><dd>Wide 16:9 or Tall 9:16, opens full screen</dd></div>
+        <div><dt>Price</dt><dd>Announced at launch</dd></div>
+      </dl>
+      <a class="btn primary big gp-get" href="#get"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1s3 1 5 1zm0 0c1.5-3 5-3.5 5-1s-3 1-5 1z"/></svg>Get it</a>
+      <p class="gp-own">Already have it? Open the launcher, go to <b>Library</b> and press <b>Play</b>.</p>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="gp-sec gp-about">
+    <div class="gp-about-copy">
+      <p class="eyebrow">About the game</p>
+      <h2>Five letters. One board. Your whole chat on the same team.</h2>
+      <p>Word Nebula turns your chat into one big brain. There’s a secret five-letter word, and your viewers guess it together, one row at a time.</p>
+      <p>Anyone in chat votes just by typing a five-letter word. Everyone gets one vote, and their last word is the one that counts, so people can change their mind until the very end. The votes add up live on screen, with the top word already showing on the board.</p>
+      <p>When your countdown hits zero, the word with the most votes goes in. Green means the letter is in the right spot, yellow means it’s in the word but somewhere else, and grey means it isn’t in the word at all. Chat reads the clues, argues about the next word, and votes again.</p>
+      <p>Solve it and everyone who voted for the winning word scores points (more for solving it sooner), with a bonus for the first person who said it. Run out of guesses and the word is shown. Either way a new word starts by itself a few seconds later, so the game never stops while you’re LIVE.</p>
+      <p>Gifts change everything. One gift crosses wrong letters off the keyboard, another shows a yellow or a green letter, and a Doughnut gives one viewer a <b>priority guess</b>: their next word skips the vote and goes straight in. Others fog the board, wipe the votes or throw in a wild guess. You decide which gift does what.</p>
+    </div>
+    <ul class="gp-goodto glass">
+      <li><b>∞</b><span>words: a new one every round, never stops</span></li>
+      <li><b>1,900+</b><span>everyday secret words, no repeats for ages</span></li>
+      <li><b>6,400+</b><span>words your chat can guess with</span></li>
+      <li><b>14</b><span>kinds of gift action</span></li>
+      <li><b>15 s</b><span>priority guesses, or any time you set</span></li>
+      <li><b>3 to 10</b><span>guesses per word, you pick</span></li>
+    </ul>
+  </section>
+
+  <!-- HOW A WORD PLAYS OUT -->
+  <section class="gp-sec" id="how">
+    <div class="sec-head"><p class="eyebrow">How it plays</p><h2>How a word plays out</h2><p>No commands to learn. If your viewers can type a word, they can play.</p></div>
+    <ol class="steps wn-steps">
+      <li class="step glass"><span class="step-num">1</span><h3>Chat votes</h3><p>Viewers type a five-letter word in chat, like <b>crane</b>. One vote each, and their last word counts. Words that aren’t real, were already tried, or are on your blocked list don’t count.</p></li>
+      <li class="step glass"><span class="step-num">2</span><h3>The countdown runs</h3><p>You pick the countdown, from 10 seconds to 2 minutes. It starts at the first vote, or runs all the time if you prefer. The top word glows on the board while chat decides.</p></li>
+      <li class="step glass"><span class="step-num">3</span><h3>The top word goes in</h3><p>At zero, the word with the most votes is played and flips green, yellow and grey. A tie goes to the word that was said first. Votes reset for the next guess.</p></li>
+      <li class="step glass"><span class="step-num">4</span><h3>Solve it, score, repeat</h3><p>Everyone who voted for the winning word scores, the streak grows, and the leaderboard updates. A fresh word starts by itself after a short pause.</p></li>
+    </ol>
+  </section>
+
+  <!-- THE BIG GIFTS -->
+  <section class="gp-sec" id="gifts">
+    <div class="sec-head"><p class="eyebrow">Gifts that matter</p><h2>Every gift changes the board</h2><p>Hints help chat, chaos tests them, and every pop-up shows who did it.</p></div>
+    <div class="gp-new">
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/word-nebula/priority.webp" type="image/webp"><img src="../assets/img/games/word-nebula/priority.jpg" width="1280" height="720" loading="lazy" alt="A viewer has the priority guess: a gold banner with their name and a timer bar, while chat votes wait on the left"></picture><figcaption><b>Priority guess</b><span>The gifter gets the spotlight and 15 seconds (or the time you set) to type a word. It skips the vote and goes straight in. A typo just shows on screen, and they can try again until the timer runs out.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/word-nebula/voting.webp" type="image/webp"><img src="../assets/img/games/word-nebula/voting.jpg" width="1280" height="720" loading="lazy" alt="Chat votes for PLAID, PLANK and FLANK on the left, with wrong letters crossed off the keyboard and a green L in the clues"></picture><figcaption><b>Hints: wrong letters, yellows and greens</b><span>Cross wrong letters off the keyboard, show a letter that’s in the word, or show a letter in its exact spot. Hints land in the Clues box so everyone can see them.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/word-nebula/fog.webp" type="image/webp"><img src="../assets/img/games/word-nebula/fog.jpg" width="1280" height="720" loading="lazy" alt="Fog rolls over the board and every color disappears from the tiles, the keyboard and the clues"></picture><figcaption><b>Chaos: fog, wild guesses and wiped votes</b><span>Fog hides every color for a while. A wild guess throws a random word in and uses up a row. Clear the votes makes chat start over, right before the timer ends.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/word-nebula/solved.webp" type="image/webp"><img src="../assets/img/games/word-nebula/solved.jpg" width="1280" height="720" loading="lazy" alt="SOLVED 3/6 with confetti, the points for the viewer who guessed it and the Top solvers leaderboard"></picture><figcaption><b>Points, streaks and a leaderboard</b><span>Solve sooner for more points, with double points (or more) when someone sends the gift for it. Top solvers stay on screen, and the streak counts how many words chat got in a row.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- WHAT VIEWERS CAN DO -->
+  <section class="gp-sec">
+    <div class="sec-head"><p class="eyebrow">Your chat, your rules</p><h2>What your viewers can do</h2><p>Pick any of these for any gift, for likes, follows and shares, or for chat commands. Amounts and times are yours to set.</p></div>
+    <div class="gp-acts">
+      <div class="gp-act glass good"><h3>Help chat solve it</h3><p>Hints and helpers that get the word closer.</p><ul class="gp-chips"><li>Remove wrong letters</li><li>Yellow letter</li><li>Green letter</li><li>Priority guess</li><li>Extra guess</li><li>Lock it in</li><li>More time</li></ul></div>
+      <div class="gp-act glass bad"><h3>Make it harder</h3><p>For viewers who like watching chat panic.</p><ul class="gp-chips"><li>Fog</li><li>Wild guess</li><li>Clear the votes</li><li>Lose a guess</li><li>Less time</li></ul></div>
+      <div class="gp-act glass big"><h3>Change the round</h3><p>The big moments.</p><ul class="gp-chips"><li>Double points (stacks up to 5x)</li><li>New word (shows the answer, ends the streak)</li></ul></div>
+    </div>
+  </section>
+
+  <!-- READY-MADE SETUP -->
+  <section class="gp-sec" id="setup">
+    <div class="sec-head"><p class="eyebrow">Ready on day one</p><h2>The gift setup it comes with</h2><p>Fun from the first gift. Change any of it in the launcher’s <b>Gift setup</b>, and press ▶ Test to try an action without a real gift.</p></div>
+    <div class="wn-setup glass">
+      <table>
+        <thead><tr><th scope="col">When a viewer sends…</th><th scope="col">This happens</th></tr></thead>
+        <tbody>
+          <tr><td>Rose</td><td class="g">Removes 1 wrong letter from the keyboard</td></tr>
+          <tr><td>Finger Heart</td><td class="g">Shows a yellow letter (in the word)</td></tr>
+          <tr><td>Perfume</td><td class="g">Shows a green letter (right spot)</td></tr>
+          <tr><td>Doughnut</td><td class="gold">Priority guess for the gifter, 15 seconds</td></tr>
+          <tr><td>Hand Hearts</td><td class="g">One extra guess (row)</td></tr>
+          <tr><td>GG</td><td class="g">Locks in the top word right now</td></tr>
+          <tr><td>Ice Cream Cone</td><td class="g">5 more seconds on the countdown</td></tr>
+          <tr><td>TikTok</td><td class="b">Fog for 8 seconds</td></tr>
+          <tr><td>Cap</td><td class="b">10 seconds off the countdown</td></tr>
+          <tr><td>Paper Crane</td><td class="b">Clears every vote</td></tr>
+          <tr><td>Love Painting</td><td class="b">Takes away a guess</td></tr>
+          <tr><td>Swan</td><td class="b">A wild guess goes in</td></tr>
+          <tr><td>Galaxy</td><td class="gold">Double points for this word</td></tr>
+          <tr><td>Interstellar</td><td class="b">New word (shows the answer)</td></tr>
+          <tr><td>Every 500 likes</td><td class="g">Removes 1 wrong letter</td></tr>
+          <tr><td>A new follow</td><td class="g">Removes 1 wrong letter (once per viewer every 12 hours)</td></tr>
+          <tr><td>A share</td><td class="g">5 more seconds on the countdown</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="gp-sec">
+    <div class="sec-head"><p class="eyebrow">Made for streaming</p><h2>Built for your LIVE</h2></div>
+    <div class="mini-grid gp-feats">
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span><h4>One vote per viewer</h4><p>Each person’s last word is their vote, so spamming doesn’t help and changing your mind does. The vote board shows the top words, how many, and who said them first.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h4>Your countdown</h4><p>10 seconds for chaos, 2 minutes for a slow chat, or anything in between. Start it at the first vote, or keep it ticking all the time.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><h4>Priority guesses</h4><p>The gifter gets a big gold banner with their picture and their own timer. Their word goes straight in. Several at once wait in line.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg></span><h4>Unlimited words</h4><p>A new secret word every round, picked from 1,900+ everyday words, with no repeats for a long, long time.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></span><h4>Points and streaks</h4><p>Top solvers stay on screen, and their points carry over to your next stream. The streak counts words solved in a row, and a lost word resets it.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><h4>Clean words only</h4><p>Slurs and explicit words never count and never show on the board. Add your own blocked words too, for anything your chat keeps spamming.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l4-12h2l4 12M5.5 14h7M17 8v10M14 11h6"/></svg></span><h4>Hard mode</h4><p>Turn it on and chat has to use every clue: green letters stay in place and yellow letters must be in every vote.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg></span><h4>Easy on every eye</h4><p>Swap green and yellow for orange and blue (high contrast), so color-blind viewers can follow too.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><h4>Sounds made for it</h4><p>Tiles flip with a ping, the last five seconds tick, and a solve gets a fanfare and confetti. Set the volume, or turn it off.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="13" height="9" rx="1.5"/><rect x="17" y="4" width="4.5" height="9" rx="1"/><path d="M6 19h6M9 14v5"/></svg></span><h4>Wide or Tall, full screen</h4><p>Play in 16:9 or 9:16: every panel moves to fit. When the game’s shape matches your screen, it opens full screen. Capture it in TikTok LIVE Studio or OBS.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/></svg></span><h4>Test before you go LIVE</h4><p>Every action has a ▶ Test button in Gift setup, so you can see what each gift does without a real one.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg></span><h4>Picks up where you left off</h4><p>Close the game mid-word and it comes back to the same word, guesses and clues. The leaderboard and streak are saved too.</p></div>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="gp-sec gp-about wn-settings">
+    <div class="gp-about-copy">
+      <p class="eyebrow">Settings</p>
+      <h2>Make it fit your chat</h2>
+      <p>Press <b>Esc</b> in the game for the menu. The countdown waits while it’s open, and votes still count.</p>
+      <ul class="checks">
+        <li><b>Countdown:</b> 10 seconds to 2 minutes, starting at the first vote or right away</li>
+        <li><b>Guesses per word:</b> 3 to 10 (gifts can still add or take rows)</li>
+        <li><b>Pause between words:</b> 4 to 20 seconds</li>
+        <li><b>How chat votes:</b> just the word, the word or <b>!g word</b>, or only <b>!g word</b></li>
+        <li><b>Hard mode, the top word on the board, colors and sound</b></li>
+        <li><b>Blocked words, Skip this word and Reset leaderboard</b></li>
+      </ul>
+    </div>
+    <div class="shot-frame wn-shot"><picture><source srcset="../assets/img/games/word-nebula/settings.webp" type="image/webp"><img src="../assets/img/games/word-nebula/settings.jpg" width="1280" height="720" loading="lazy" alt="The Word Nebula menu: countdown, when it starts, guesses per word, pause between words, how chat votes, hard mode, colors, sound and blocked words"></picture></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="gp-sec" id="faq">
+    <div class="sec-head"><p class="eyebrow">FAQ</p><h2>Questions about Word Nebula</h2></div>
+    <div class="faq">
+      <details><summary>How do viewers vote?</summary><p>They type a five-letter word in chat, on its own, like <b>crane</b> or <b>CRANE!</b>. Emojis and @mentions are ignored. They can also type <b>!g crane</b>. A word inside a sentence doesn’t count, so normal chatting won’t vote by accident. You can switch to <b>!g</b> only in the menu.</p></details>
+      <details><summary>Can a viewer vote more than once?</summary><p>No. Each viewer has one vote, and it’s always their last word. Typing the same word again changes nothing; typing a new word moves their vote.</p></details>
+      <details><summary>What happens with a tie?</summary><p>The word that was said first wins. The vote board shows who said each word first.</p></details>
+      <details><summary>What if nobody votes?</summary><p>By default the countdown waits for the first vote, so a quiet chat never burns guesses. If you set it to run all the time, it simply starts again.</p></details>
+      <details><summary>How does a priority guess work?</summary><p>The viewer who sent the gift gets a gold banner and their own timer (15 seconds unless you change it in Gift setup). The voting countdown pauses, and their next real word goes straight in. If they mistype, the game shows it and lets them try again. If time runs out, chat goes back to voting. Several priority guesses at once wait in line.</p></details>
+      <details><summary>Do hints ever reveal too much?</summary><p>A hint never repeats what’s already known. Once every wrong letter is crossed off, or every spot is green, the game says so instead. A hint sent between words waits for the next word.</p></details>
+      <details><summary>How are points worked out?</summary><p>Everyone who voted for the winning word gets 10 points for every guess left, counting the winning one (60 on the first try of 6, 10 on the last), and the first person who said it gets 10 more. Double points multiply all of it.</p></details>
+      <details><summary>Can my chat type bad words onto the board?</summary><p>No. Slurs and explicit words never count as votes and never show. You can add your own blocked words in the menu too.</p></details>
+      <details><summary>Where do the words come from?</summary><p>From SCOWL, a free word list used by spell checkers. Secret words are everyday words without plurals or odd forms, and chat can guess with over 6,400 words, in US and UK spellings.</p></details>
+    </div>
+  </section>
+
+  <!-- GET IT -->
+  <section class="gp-sec" id="get">
+    <div class="sec-head"><p class="eyebrow">Get it</p><h2>Want Word Nebula on your stream?</h2><p>The game unlocks with the Word Nebula role in our Discord, or with Star Pass, and shows up in your launcher by itself.</p></div>
+    <div class="gp-choices">
+      <article class="gp-choice glass main">
+        <span class="gp-choice-tag">I want it</span>
+        <h3>Get the game</h3>
+        <ol class="gp-steps">
+          <li><b>Join our Discord.</b> That’s where the game’s role is given out, and where testers get it first.</li>
+          <li><b>Get the Word Nebula role.</b> How it’s handed out, and the price, are announced in the Discord at launch. Star Pass unlocks it too.</li>
+          <li><b>Sign in to the launcher with Discord.</b> Word Nebula appears in your Library. Press Install, then Play.</li>
+        </ol>
+        <div class="cta-row">
+          <a class="btn discord big" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M15 10.5h.01"/></svg>Get it on Discord</a>
+        </div>
+      </article>
+      <article class="gp-choice glass">
+        <span class="gp-choice-tag soft">Just looking</span>
+        <h3>Start with the free launcher</h3>
+        <p>Overlays, alert sounds, chat text to speech and LIVE stats are free, with no game needed. Word Nebula shows on the launcher’s Games page, ready for when you want it.</p>
+        <div class="cta-row">
+          <a class="btn ghost big" href="https://github.com/tyzy-creator/nebula-arcade-test/releases/latest/download/Nebula-Arcade-Test-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download the launcher</a>
+        </div>
+        <p class="gp-small">Windows 10 and 11. Windows may warn you the first time: press <b>More info</b>, then <b>Run anyway</b>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- NEEDS -->
+  <section class="gp-sec gp-needs-wrap">
+    <div class="gp-needs glass">
+      <h2>What you need</h2>
+      <ul class="checks">
+        <li>A Windows 10 or 11 PC</li>
+        <li>The free Nebula Arcade launcher and a Discord account</li>
+        <li>Your TikTok username (TikFinity or BetterTok Desktop work too, but aren’t needed)</li>
+        <li>TikTok LIVE Studio or OBS to show the game on stream</li>
+        <li>A chat that can spell (most of the time)</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<div class="gp-lightbox" id="lightbox" hidden>
+  <button class="gp-lb-close" type="button" aria-label="Close">×</button>
+  <img alt="">
+</div>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span></a>
+      <p>Chat-powered games for TikTok LIVE.</p>
+    </div>
+    <div class="foot-col"><h4>Explore</h4><a href="../index.html#how">How it works</a><a href="../index.html#games">Games</a><a href="index.html">All games</a><a href="../index.html#launcher">Launcher</a><a href="../index.html#download">Download</a><a href="../index.html#faq">FAQ</a></div>
+    <div class="foot-col"><h4>Community</h4><a href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a><a href="../index.html#support">Get help</a></div>
+    <div class="foot-col"><h4>Legal</h4><a href="../terms.html">Terms of Service</a><a href="../privacy.html">Privacy Policy</a></div>
+  </div>
+  <p class="disclaimer">Nebula Arcade is an independent studio. Not affiliated with or endorsed by TikTok, ByteDance, TikFinity, BetterTok, Discord, Mojang or Microsoft. © 2026 Nebula Arcade.</p>
+</footer>
+
+<script src="../assets/stars.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/game.js"></script>
+</body>
+</html>
