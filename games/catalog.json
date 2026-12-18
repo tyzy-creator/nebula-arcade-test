@@ -1,0 +1,25 @@
+{
+  "_help": "Nebula Arcade's games list (launcher 0.9.0+). Each game installs from its locked package in games/packages; the store server gives the key only to Discord accounts that own the game. 'upcoming' fills the Upcoming games box on the launcher's Home page.",
+  "version": 1,
+  "games": [
+    {
+      "id": "vacuum-the-nebula",
+      "name": "Vacuum the Nebula",
+      "description": "Vacuum the stardust off three planets (the Nebula, Mars and Uranus) while your viewers add more, lock you in jail and call in UFO resets.",
+      "cover": "../assets/img/vacuum-the-nebula.jpg",
+      "page": "vacuum-the-nebula.html",
+      "roleIds": [
+        "1581161396656144464",
+        "1582252806512050237"
+      ],
+      "version": "2.0.5",
+      "package": {
+        "url": "packages/vacuum-the-nebula-2.0.5.nag",
+        "size": 507818,
+        "sha256": "8232b9fec0089177515fa0e3fa1c35e7fdb2dbf6bf3f6e417d9657f28ddfb5a5",
+        "minLauncher": "0.9.0"
+      }
+    }
+  ],
+  "upcoming": []
+}
