@@ -12,11 +12,11 @@
         "1581161396656144464",
         "1582252806512050237"
       ],
-      "version": "2.1.0",
+      "version": "2.1.1",
       "package": {
-        "url": "packages/vacuum-the-nebula-2.1.0.nag",
-        "size": 5513967,
-        "sha256": "3674e7b21111c0a9b55de9be41142822498c89f0fc5c6811dc36acdc41dfdab6",
+        "url": "packages/vacuum-the-nebula-2.1.1.nag",
+        "size": 5521489,
+        "sha256": "a24e1b4c8c3663cd2f045437ea8dbfd622a9916966936c08d2664ee99ca82f55",
         "minLauncher": "0.9.0"
       }
     },
