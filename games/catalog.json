@@ -23,18 +23,18 @@
     {
       "id": "word-nebula",
       "name": "Word Nebula",
-      "description": "Your whole chat guesses the five-letter word together. Viewers vote by typing words, the top word goes in when your countdown ends, and gifts buy hints, priority guesses and chaos. Unlimited words.",
+      "description": "Your whole chat guesses the five-letter word together, or races you in Streamer vs Chat. Viewers vote by typing words, the top word goes in when your countdown ends, and gifts buy hints, priority guesses and chaos. Unlimited words.",
       "cover": "../assets/img/word-nebula.jpg",
       "page": "word-nebula.html",
       "roleIds": [
         "1583376873537277983",
         "1582252806512050237"
       ],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "package": {
-        "url": "packages/word-nebula-1.0.0.nag",
-        "size": 229003,
-        "sha256": "0f04ebd6a4efe6552784f97776abea3bc0c3ef0856071e7cadc87a041e386036",
+        "url": "packages/word-nebula-1.1.0.nag",
+        "size": 234316,
+        "sha256": "55b01336a6e5ed2092ec05cf07bdb6a95edbb2567c785eaddb5adb565c71d8d6",
         "minLauncher": "0.9.2"
       }
     }

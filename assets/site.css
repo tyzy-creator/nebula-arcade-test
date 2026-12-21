@@ -503,3 +503,9 @@ h1, h2, h3 { color: #fff; }
 .wn-settings .checks b { color: #fff; }
 .wn-shot img { display: block; width: 100%; height: auto; }
 .gp-act .gp-chips + p, .gp-act p + .gp-chips { margin-top: 10px; }
+
+/* ---------- Word Nebula 1.1: two ways to play ---------- */
+.wn-modes .gp-new-card figcaption span { line-height: 1.55; }
+.wn-note { max-width: 980px; margin: 18px auto 0; padding: 16px 20px; font-size: 15.5px; line-height: 1.55; color: #E2D9FF; border-left: 3px solid #FFC857; }
+.wn-note b { color: #fff; }
+.wn-under { max-width: 860px; margin: 14px auto 0; text-align: center; font-size: 14.5px; color: var(--muted); }
