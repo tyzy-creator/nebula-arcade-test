@@ -1,6 +1,6 @@
 # Nebula Arcade rooms
 
-The small server that connects the players of one co-op crew (Dig Through World, up to 8 players). It holds no accounts, no
+The small server that connects the players of one co-op crew (Dig Through The World, up to 8 players). It holds no accounts, no
 passwords and no keys, and it saves nothing except whether a room is locked. Players connect to Cloudflare, not to each other.
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/tyzy-creator/nebula-arcade-test/tree/main/rooms-server)
