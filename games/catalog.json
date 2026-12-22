@@ -39,20 +39,20 @@
       }
     },
     {
-      "id": "dig-the-nebula",
-      "name": "Dig the Nebula",
-      "description": "Dig a giant hole down to the star trapped in a purple planet. Sell what you find, buy bigger tools, and hold on while your viewers fill the hole back in, drop star bombs and wake the giant worm.",
-      "cover": "../assets/img/dig-the-nebula.jpg",
+      "id": "dig-world",
+      "name": "Dig Through World",
+      "description": "Dig anywhere, from an old farm down to the core of the Earth, alone or with up to 7 friends. Sell what you find, buy bigger tools, and hold on while your viewers fill the hole back in, drop star bombs and wake the giant worm.",
+      "cover": "../assets/img/dig-world.jpg",
       "page": "index.html",
       "roleIds": [
         "1582263118980063376",
         "1582252806512050237"
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "package": {
-        "url": "packages/dig-the-nebula-0.1.0.nag",
-        "size": 9166277,
-        "sha256": "5a78ce5680d7977ebfa8336d5d4a6e4ab7baaf376c4737050c0dffe534a67a2a",
+        "url": "packages/dig-world-0.2.0.nag",
+        "size": 9255886,
+        "sha256": "ddb89e5d412db21f8b7793fb6340617e30f867ac166c35ed0c399dd210565560",
         "minLauncher": "0.9.2"
       }
     }
