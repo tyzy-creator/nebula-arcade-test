@@ -57,19 +57,20 @@
       }
     },
     {
-      "id": "dont-bite",
-      "name": "Don’t Bite!",
+      "id": "lick-to-the-center",
+      "name": "Lick to the Center",
       "description": "You’re the mouth. Walk around a summer fair full of giant lollipops and lick every one down to its center, while your viewers send dogs to lick with you, chef cats to pour the syrup back on, and tempt you to bite.",
-      "cover": "../assets/img/dont-bite.jpg",
+      "cover": "../assets/img/lick-to-the-center.jpg",
       "page": "index.html",
       "roleIds": [
+        "1585109922994200687",
         "1582252806512050237"
       ],
-      "version": "0.4.0",
+      "version": "0.4.1",
       "package": {
-        "url": "packages/dont-bite-0.4.0.nag",
-        "size": 407359,
-        "sha256": "a8d4751f05a4229132e1698ce94c2f86e9b63b87fe82d34d88c99861ff8c03a9",
+        "url": "packages/lick-to-the-center-0.4.1.nag",
+        "size": 418434,
+        "sha256": "39ce85ddcf8d825177881dd08683d93702b84fb5b407f6e1ddd4f2348fdae83b",
         "minLauncher": "0.9.12"
       }
     },
