@@ -77,18 +77,18 @@
     {
       "id": "nebullion",
       "name": "Nebullion",
-      "description": "Name something… but make it rare. You and your chat answer the same prompt, the first answer starts the countdown, and the rarer the answer, the farther your ride goes. 13 packs with their own worlds, over 3,000 prompts, unlimited play.",
+      "description": "Name something… but make it rare. Play by yourself, with chat or against chat: the rarer the answer, the farther your ride goes. Six ways to play, 13 packs, about 4,700 prompts and 69 places to see.",
       "cover": "../assets/img/nebullion.jpg",
       "page": "index.html",
       "roleIds": [
         "1584956090607607999",
         "1582252806512050237"
       ],
-      "version": "0.3.0",
+      "version": "0.4.0",
       "package": {
-        "url": "packages/nebullion-0.3.0.nag",
-        "size": 1063817,
-        "sha256": "ef9d41e74d410aa499f00b06649cb1f3e7d8e5b4d5e39d0dc2c7d7a863148240",
+        "url": "packages/nebullion-0.4.0.nag",
+        "size": 3219993,
+        "sha256": "dda804278c96a491d309fe7fe33748b69ae870354594c76f55d3e0b3e1771c6c",
         "minLauncher": "0.9.2"
       }
     }
