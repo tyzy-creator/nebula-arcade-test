@@ -59,18 +59,18 @@
     {
       "id": "dont-bite",
       "name": "Don’t Bite!",
-      "description": "You’re the mouth. Walk around a summer fair full of giant lollipops and lick every one down to its center, while your viewers wash licks off, pour more on, lock you in candy canes and tempt you to bite.",
+      "description": "You’re the mouth. Walk around a summer fair full of giant lollipops and lick every one down to its center, while your viewers send dogs to lick with you, chef cats to pour the syrup back on, and tempt you to bite.",
       "cover": "../assets/img/dont-bite.jpg",
       "page": "index.html",
       "roleIds": [
         "1582252806512050237"
       ],
-      "version": "0.3.0",
+      "version": "0.4.0",
       "package": {
-        "url": "packages/dont-bite-0.3.0.nag",
-        "size": 397394,
-        "sha256": "b1158f8d2b74b57c8b096151b1025c32f833436a226b76c514d042a90ab633b7",
-        "minLauncher": "0.9.2"
+        "url": "packages/dont-bite-0.4.0.nag",
+        "size": 407359,
+        "sha256": "a8d4751f05a4229132e1698ce94c2f86e9b63b87fe82d34d88c99861ff8c03a9",
+        "minLauncher": "0.9.12"
       }
     },
     {
