@@ -41,18 +41,18 @@
     {
       "id": "dig-world",
       "name": "Dig Through The World",
-      "description": "Start with a soup spoon and dig through the whole world, alone or with up to 7 friends. Every dig gives points, buried finds give more. Buy better tools and machines, while your viewers fill the hole back in, blow it deeper and wake the giant worm.",
+      "description": "Start with a soup spoon and dig through the whole world, alone or with up to 7 friends. Every dig gives points, buried finds give more. Buy better tools, build drills and conveyor belts, while your viewers fill the hole back in, blow it deeper and wake the giant worm.",
       "cover": "../assets/img/dig-world.jpg",
       "page": "index.html",
       "roleIds": [
         "1582263118980063376",
         "1582252806512050237"
       ],
-      "version": "0.3.0",
+      "version": "0.4.0",
       "package": {
-        "url": "packages/dig-world-0.3.0.nag",
-        "size": 4323473,
-        "sha256": "aaac9372c9a24fa5b200e0e40cda872b4859da41798faac47a9a2619eee10dac",
+        "url": "packages/dig-world-0.4.0.nag",
+        "size": 4346832,
+        "sha256": "7055e6c9382d13d7488ec09c059e750b6c3af8d654221a111f4b3383d03946bf",
         "minLauncher": "0.9.2"
       }
     },
