@@ -509,3 +509,28 @@ h1, h2, h3 { color: #fff; }
 .wn-note { max-width: 980px; margin: 18px auto 0; padding: 16px 20px; font-size: 15.5px; line-height: 1.55; color: #E2D9FF; border-left: 3px solid #FFC857; }
 .wn-note b { color: #fff; }
 .wn-under { max-width: 860px; margin: 14px auto 0; text-align: center; font-size: 14.5px; color: var(--muted); }
+
+/* ---------- Nebullion, Dec 2026 ---------- */
+.nb-ladder { list-style: none; margin: 0 auto; padding: 0; max-width: 1180px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.nb-ladder li { --c: #C9BFE8; position: relative; overflow: hidden; display: grid; gap: 4px; align-content: start; padding: 20px 16px 16px; }
+.nb-ladder li::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--c); box-shadow: 0 0 14px var(--c); }
+.nb-ladder b { font: 800 17px/1.2 Unbounded, sans-serif; color: var(--c); }
+.nb-ladder span { color: #fff; font-weight: 700; font-size: 14.5px; }
+.nb-ladder em { font-style: normal; color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+.nb-ladder .r2 { --c: #8CCBFF; } .nb-ladder .r3 { --c: #5EF2B0; } .nb-ladder .r4 { --c: #FFCC33; } .nb-ladder .r5 { --c: #C08CFF; } .nb-ladder .r6 { --c: #FF4FA3; }
+.gp-new.nb-modes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nb-far { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.nb-far > div { padding: 18px 20px; border-top: 3px solid rgba(255,204,51,.7); }
+.nb-far h3 { margin: 0 0 6px; font-size: 17px; }
+.nb-far p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
+.gp-sec.nb-packs-wrap { padding-top: 24px; }
+.nb-packs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; }
+.nb-packs li { display: grid; gap: 3px; padding: 14px 16px; }
+.nb-packs b { color: #fff; font-size: 15.5px; }
+.nb-packs span { color: var(--muted); font-size: 14px; line-height: 1.45; }
+.nb-packs em { font-style: normal; color: #D89BFF; font-size: 12.5px; font-weight: 700; letter-spacing: .02em; margin-top: 2px; }
+.game-feature.nb-feature .gf-art img { object-position: 50% 40%; }
+@media (max-width: 1020px) { .nb-ladder { grid-template-columns: repeat(3, minmax(0, 1fr)); } .gp-new.nb-modes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nb-far { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .gp-new.nb-modes { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .nb-ladder { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nb-far { grid-template-columns: minmax(0, 1fr); } }
+.ag-card[href="nebullion.html"] .ag-art img { object-position: 50% 0%; }

@@ -1,5 +1,5 @@
 {
-  "_help": "Nebula Arcade's games list (launcher 0.9.0+). Each game installs from its locked package in games/packages; the store server gives the key only to Discord accounts that own the game. 'upcoming' fills the Upcoming games box on the launcher's Home page.",
+  "_help": "Nebula Arcade's games list (launcher 0.9.0+). Each game installs from its locked package in games/packages; the store server gives the key only to Discord accounts that own the game. 'upcoming' fills the Upcoming games box on the launcher's Home page. 'banner' sets the Home banner's slides (launcher 0.9.4+); give every slide its image and page.",
   "version": 1,
   "games": [
     {
@@ -79,7 +79,7 @@
       "name": "Nebullion",
       "description": "Name something… but make it rare. Play by yourself, with chat or against chat: the rarer the answer, the farther your ride goes. Six ways to play, 13 packs, about 4,700 prompts and 69 places to see.",
       "cover": "../assets/img/nebullion.jpg",
-      "page": "index.html",
+      "page": "nebullion.html",
       "roleIds": [
         "1584956090607607999",
         "1582252806512050237"
@@ -93,5 +93,27 @@
       }
     }
   ],
-  "upcoming": []
+  "upcoming": [],
+  "banner": [
+    {
+      "id": "vacuum-the-nebula",
+      "tag": "featured",
+      "image": "../assets/img/banner/vacuum-the-nebula.jpg",
+      "page": "vacuum-the-nebula.html"
+    },
+    {
+      "id": "word-nebula",
+      "tag": "upcoming",
+      "image": "../assets/img/banner/word-nebula.jpg",
+      "page": "word-nebula.html"
+    },
+    {
+      "id": "nebullion",
+      "tag": "upcoming",
+      "name": "Nebullion",
+      "blurb": "Name something nobody else would say. Chat answers, the top answer launches, and the rarer it is, the farther it flies.",
+      "image": "../assets/img/banner/nebullion.jpg",
+      "page": "nebullion.html"
+    }
+  ]
 }

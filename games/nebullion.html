@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>[TEST] Nebullion · Nebula Arcade</title>
+<meta name="claude:search" content="Game page for Nebullion, the Nebula Arcade rare-answer game for TikTok LIVE: chat answers a prompt like Name a sea creature, the top answer launches, and the rarer the answer the farther the ride goes (six rarities from Stardust to Supernova, 100 to 1,000 light-years). Picture gallery, how a launch plays out, the six ways to play (Chat together, Streamer vs Chat, Everyone flies, Just me, Meteor Rush, Hot Comet), how far (Unlimited, Flights of 7, Pack tour, Daily flight), the 13 packs and their worlds, gift actions (Supernova letter, star chart, rarity scan, priority answer, black hole, tractor beam, cosmic fog, warp boost), the ready-made gift setup, features, settings, FAQ, what you need, and how to get it through the Nebula Arcade Discord or Star Pass.">
+<meta name="description" content="Nebullion: name something… but make it rare. Your TikTok LIVE chat answers, the top answer launches, and the rarer it is, the farther the ride goes. Six ways to play, 13 packs, about 4,700 prompts, and gifts for hints, black holes and warp boosts.">
+<meta property="og:title" content="Nebullion · Nebula Arcade">
+<meta property="og:description" content="Name something… but make it rare. Chat answers, the top answer launches, and the rarer it is, the farther it flies. Six ways to play, 13 packs, about 4,700 prompts.">
+<meta property="og:image" content="../assets/img/games/nebullion/voting.jpg">
+<meta name="theme-color" content="#07040F">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="game-page">
+<div class="test-tag" aria-hidden="true">TEST SITE</div>
+<div class="test-bar" role="note"><b>TEST SITE</b><span>For Developers and Beta Testers. Things here may be unfinished.</span><a href="https://tyzy-creator.github.io/nebula-arcade/">Go to the real site</a></div>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="hc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="pd" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#1C0E36"/><stop offset=".6" stop-color="#0A0418"/><stop offset="1" stop-color="#04020A"/></radialGradient>
+    <linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".45" stop-color="#FF5AC8"/><stop offset=".62" stop-color="#FFB8EE"/><stop offset="1" stop-color="#6F7BFF"/></linearGradient>
+    <linearGradient id="rb" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#B14CFF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 240 240">
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 1 228 120" fill="none" stroke="url(#rb)" stroke-width="12" opacity=".7"/></g>
+      <circle cx="120" cy="120" r="64" fill="url(#pd)" stroke="url(#hc)" stroke-width="8"/>
+      <g transform="rotate(-28 120 120)"><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="url(#rf)" stroke-width="13" stroke-linecap="round"/><path d="M12 120A108 30 0 0 0 228 120" fill="none" stroke="#FFF0FB" stroke-width="4" stroke-linecap="round"/></g>
+    </symbol>
+    <linearGradient id="hzRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF"/><stop offset=".5" stop-color="#B14CFF"/><stop offset="1" stop-color="#FF5AC8"/></linearGradient>
+    <radialGradient id="hzBody" cx="50%" cy="8%" r="70%"><stop offset="0" stop-color="#1E0F3D"/><stop offset=".45" stop-color="#0B0520"/><stop offset="1" stop-color="#03010A"/></radialGradient>
+    <linearGradient id="hzRing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset=".2" stop-color="#6F7BFF"/><stop offset=".5" stop-color="#FF8BE0"/><stop offset=".8" stop-color="#B14CFF"/><stop offset="1" stop-color="#B14CFF" stop-opacity="0"/></linearGradient>
+    <filter id="hzBlur" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+</svg>
+<div class="space" aria-hidden="true"><div class="neb neb-a"></div><div class="neb neb-b"></div><div class="neb neb-c"></div><canvas id="sky"></canvas></div>
+
+<header class="site-head" id="top">
+  <a class="brand" href="../index.html" aria-label="Nebula Arcade home">
+    <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="../index.html#how">How it works</a>
+    <a href="../index.html#games" aria-current="page">Games</a>
+    <a href="../index.html#launcher">Launcher</a>
+    <a href="../index.html#faq">FAQ</a>
+    <a href="../index.html#support">Support</a>
+  </nav>
+  <div class="head-cta">
+    <a class="btn ghost small hide-sm" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a>
+    <a class="btn primary small" href="../index.html#download">Download</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="gp">
+  <a class="gp-back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All games</a>
+
+  <!-- TOP: pictures + get box -->
+  <section class="gp-top">
+    <div class="gp-gallery" id="gallery" aria-roledescription="carousel" aria-label="Nebullion pictures">
+      <div class="gp-stage shot-frame">
+          <figure class="gp-slide on" data-i="0"><picture><source srcset="../assets/img/games/nebullion/cover.webp" type="image/webp"><img src="../assets/img/games/nebullion/cover.jpg" width="1280" height="720" alt="Nebullion: the title over four worlds: a safari jeep, a ball in a stadium, a boombox on a piano stage and a rocket over an exploding star"></picture><figcaption>Nebullion: name something nobody else would say</figcaption></figure>
+          <figure class="gp-slide" data-i="1" hidden><picture><source srcset="../assets/img/games/nebullion/start.webp" type="image/webp"><img src="../assets/img/games/nebullion/start.jpg" width="1280" height="720" loading="lazy" alt="The start screen: six cards with a Start button each (Just me, Chat together, Streamer vs Chat, Everyone flies, Meteor Rush, Hot Comet) and the choices Unlimited, Flights of 7, Pack tour and Daily flight"></picture><figcaption>Six ways to play, each with its own Start button</figcaption></figure>
+          <figure class="gp-slide" data-i="2" hidden><picture><source srcset="../assets/img/games/nebullion/voting.webp" type="image/webp"><img src="../assets/img/games/nebullion/voting.jpg" width="1280" height="720" loading="lazy" alt="Name a sea creature: chat’s answers on the left (Nudibranch 4 votes, Octopus 2, Shark, Leafy Sea Dragon, Jellyfish, Orca), a submarine by some coral and the countdown at 22"></picture><figcaption>Chat answers: one vote each, the top answer launches</figcaption></figure>
+          <figure class="gp-slide" data-i="3" hidden><picture><source srcset="../assets/img/games/nebullion/supernova.webp" type="image/webp"><img src="../assets/img/games/nebullion/supernova.jpg" width="1280" height="720" loading="lazy" alt="SUPERNOVA, +2,000 light-years: NUDIBRANCH lands next to a golden statue, with what chat said and the Top crew this week"></picture><figcaption>The rarest kind of answer: Supernova</figcaption></figure>
+          <figure class="gp-slide" data-i="4" hidden><picture><source srcset="../assets/img/games/nebullion/versus.webp" type="image/webp"><img src="../assets/img/games/nebullion/versus.jpg" width="1280" height="720" loading="lazy" alt="Streamer vs Chat on Name a fruit: chat’s WATERMELON lands on Satellite, +200 light-years, and the streamer’s DURIAN lands on Alien, +800 light-years"></picture><figcaption>Streamer vs Chat: two rides, one countdown</figcaption></figure>
+          <figure class="gp-slide" data-i="5" hidden><picture><source srcset="../assets/img/games/nebullion/gifts.webp" type="image/webp"><img src="../assets/img/games/nebullion/gifts.jpg" width="1280" height="720" loading="lazy" alt="Gift pop-ups during a prompt: letters of a hidden Supernova answer, a star chart of three answers, a banned letter, a warp boost and a shield"></picture><figcaption>Gifts send hints, shields and warp boosts</figcaption></figure>
+          <figure class="gp-slide" data-i="6" hidden><picture><source srcset="../assets/img/games/nebullion/chaos.webp" type="image/webp"><img src="../assets/img/games/nebullion/chaos.jpg" width="1280" height="720" loading="lazy" alt="Cosmic fog hides the prompt and the votes while pop-ups say a viewer dragged the rocket back 200 light-years"></picture><figcaption>Chaos: fog, black holes and tractor beams</figcaption></figure>
+          <figure class="gp-slide" data-i="7" hidden><picture><source srcset="../assets/img/games/nebullion/rush.webp" type="image/webp"><img src="../assets/img/games/nebullion/rush.jpg" width="1280" height="720" loading="lazy" alt="Meteor Rush: CRASH! 11 answers, your best yet, rarest DURIAN, with the answers chat and the streamer gave on the left"></picture><figcaption>Meteor Rush: keep the answers coming</figcaption></figure>
+          <figure class="gp-slide" data-i="8" hidden><picture><source srcset="../assets/img/games/nebullion/comet.webp" type="image/webp"><img src="../assets/img/games/nebullion/comet.jpg" width="1280" height="720" loading="lazy" alt="Hot Comet: STREAMER GOT HIT! after 2 answers in a row, with the hearts for chat and the streamer in the corner"></picture><figcaption>Hot Comet: take turns, no repeats, three hearts</figcaption></figure>
+          <figure class="gp-slide" data-i="9" hidden><picture><source srcset="../assets/img/games/nebullion/worlds.webp" type="image/webp"><img src="../assets/img/games/nebullion/worlds.jpg" width="1280" height="720" loading="lazy" alt="Four worlds side by side: a plane over a windmill and pyramids, a rocket over a planet, a paper plane in a library and a jeep in a jungle"></picture><figcaption>A world for every question</figcaption></figure>
+          <figure class="gp-slide" data-i="10" hidden><picture><source srcset="../assets/img/games/nebullion/packs.webp" type="image/webp"><img src="../assets/img/games/nebullion/packs.jpg" width="1280" height="720" loading="lazy" alt="Where to next? Chat types 1 to 4 to pick the next pack: Movies &amp; TV, Animal Kingdom, Turn It Up or Everyday Life"></picture><figcaption>After each flight, chat picks the next world</figcaption></figure>
+          <figure class="gp-slide" data-i="11" hidden><picture><source srcset="../assets/img/games/nebullion/summary.webp" type="image/webp"><img src="../assets/img/games/nebullion/summary.jpg" width="1280" height="720" loading="lazy" alt="Flight 1 complete: 4,150 light-years, the top three voters, and all seven prompts with the answer that flew and a Supernova answer for each"></picture><figcaption>The flight log: seven launches, no spoilers to share</figcaption></figure>
+          <figure class="gp-slide" data-i="12" hidden><picture><source srcset="../assets/img/games/nebullion/tall.webp" type="image/webp"><img src="../assets/img/games/nebullion/tall.jpg" width="1280" height="720" loading="lazy" alt="Three phone-shaped screenshots in Tall 9:16: voting, a Supernova landing and the start screen"></picture><figcaption>Tall 9:16, made for phone screens</figcaption></figure>
+          <figure class="gp-slide" data-i="13" hidden><picture><source srcset="../assets/img/games/nebullion/settings.webp" type="image/webp"><img src="../assets/img/games/nebullion/settings.jpg" width="1280" height="720" loading="lazy" alt="The game menu: How you play, Packs, Countdown and votes, Star Log, Pilot, and Sound and records"></picture><figcaption>Pick how you play, your packs and your countdown with Esc</figcaption></figure>
+        <button class="gp-arrow prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="gp-arrow next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <span class="gp-count" aria-live="polite">1 / 14</span>
+      </div>
+      <p class="gp-cap" aria-hidden="true">Nebullion: name something nobody else would say</p>
+      <div class="gp-thumbs" role="group" aria-label="Choose a picture">
+          <button class="gp-thumb on" type="button" data-i="0" aria-label="Show picture 1: Nebullion: name something nobody else would say" aria-current="true"><img src="../assets/img/games/nebullion/cover.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/cover.jpg'" width="160" height="90" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="1" aria-label="Show picture 2: Six ways to play, each with its own Start button"><img src="../assets/img/games/nebullion/start.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/start.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="2" aria-label="Show picture 3: Chat answers: one vote each, the top answer launches"><img src="../assets/img/games/nebullion/voting.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/voting.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="3" aria-label="Show picture 4: The rarest kind of answer: Supernova"><img src="../assets/img/games/nebullion/supernova.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/supernova.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="4" aria-label="Show picture 5: Streamer vs Chat: two rides, one countdown"><img src="../assets/img/games/nebullion/versus.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/versus.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="5" aria-label="Show picture 6: Gifts send hints, shields and warp boosts"><img src="../assets/img/games/nebullion/gifts.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/gifts.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="6" aria-label="Show picture 7: Chaos: fog, black holes and tractor beams"><img src="../assets/img/games/nebullion/chaos.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/chaos.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="7" aria-label="Show picture 8: Meteor Rush: keep the answers coming"><img src="../assets/img/games/nebullion/rush.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/rush.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="8" aria-label="Show picture 9: Hot Comet: take turns, no repeats, three hearts"><img src="../assets/img/games/nebullion/comet.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/comet.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="9" aria-label="Show picture 10: A world for every question"><img src="../assets/img/games/nebullion/worlds.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/worlds.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="10" aria-label="Show picture 11: After each flight, chat picks the next world"><img src="../assets/img/games/nebullion/packs.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/packs.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="11" aria-label="Show picture 12: The flight log: seven launches, no spoilers to share"><img src="../assets/img/games/nebullion/summary.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/summary.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="12" aria-label="Show picture 13: Tall 9:16, made for phone screens"><img src="../assets/img/games/nebullion/tall.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/tall.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+          <button class="gp-thumb" type="button" data-i="13" aria-label="Show picture 14: Pick how you play, your packs and your countdown with Esc"><img src="../assets/img/games/nebullion/settings.webp" onerror="this.onerror=null;this.src='../assets/img/games/nebullion/settings.jpg'" width="160" height="90" loading="lazy" alt=""></button>
+      </div>
+    </div>
+
+    <aside class="gp-box glass" aria-labelledby="gameName">
+      <span class="pill">Coming soon</span><span class="pill new">New game</span>
+      <h1 id="gameName">Nebullion</h1>
+      <p class="gp-tag">Name something… but make it rare. Your chat answers, the top answer launches, and the rarer it is, the farther your ride goes.</p>
+      <dl class="gp-facts">
+        <div><dt>Type</dt><dd>Rare-answer game for you and your chat</dd></div>
+        <div><dt>Ways to play</dt><dd>Six: with chat, against chat, everyone for themselves, by yourself, Meteor Rush and Hot Comet</dd></div>
+        <div><dt>Prompts</dt><dd>About 4,700 in 13 packs, with 238,000+ answers it knows</dd></div>
+        <div><dt>Runs in</dt><dd>The Nebula Arcade launcher (Windows 10 and 11)</dd></div>
+        <div><dt>Works with</dt><dd>Your TikTok LIVE directly, or TikFinity or BetterTok Desktop</dd></div>
+        <div><dt>Screen</dt><dd>Wide 16:9 or Tall 9:16, opens full screen</dd></div>
+        <div><dt>Price</dt><dd>Announced at launch</dd></div>
+      </dl>
+      <a class="btn primary big gp-get" href="#get"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1s3 1 5 1zm0 0c1.5-3 5-3.5 5-1s-3 1-5 1z"/></svg>Get it</a>
+      <p class="gp-own">Already have it? Open the launcher, go to <b>Library</b> and press <b>Play</b>.</p>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="gp-sec gp-about">
+    <div class="gp-about-copy">
+      <p class="eyebrow">About the game</p>
+      <h2>Everybody says “dog”. Be the one who says “axolotl”.</h2>
+      <p>Nebullion gives your chat a prompt, like <b>Name a sea creature</b>, and asks for the answer nobody else would think of. Anyone in chat answers just by typing it. Everyone gets one vote and their last answer counts, so people can change their mind until the very end.</p>
+      <p>When the countdown hits zero, the top answer launches. A little green pilot takes off in a ride that fits the question (a submarine for sea creatures, a tractor for farm animals, a rocket for space) and keeps going until it lands on how rare the answer was. An obvious answer barely leaves the ground. A really rare one goes all the way to <b>Supernova</b>.</p>
+      <p>After it lands, everyone sees what chat said and how rare each answer was, plus a few rare answers nobody tried. Seven launches make a <b>flight</b>, and in Unlimited the flights never stop: each prompt starts where the last answer landed, past real stars and nebulas at their real distances.</p>
+      <p>Play it six ways. Answer <b>with</b> your chat, race it in <b>Streamer vs Chat</b>, let every viewer fly their own ride, play <b>by yourself</b> with no chat at all, or try <b>Meteor Rush</b> and <b>Hot Comet</b>. Each way has its own Start button on the first screen.</p>
+      <p>Gifts join in. One shows letters of a hidden Supernova answer, another gives one viewer a <b>priority answer</b>, and a Galaxy doubles the distance. Others swallow the top answer in a black hole, drag the ride back with a tractor beam, or fog the whole screen. You decide which gift does what.</p>
+    </div>
+    <ul class="gp-goodto glass">
+      <li><b>∞</b><span>flights in Unlimited, the distance never resets</span></li>
+      <li><b>~4,700</b><span>prompts in 13 packs</span></li>
+      <li><b>238,000+</b><span>answers it knows, spelled your chat’s way</span></li>
+      <li><b>69</b><span>places to land: 13 worlds and 56 spots that fit the question</span></li>
+      <li><b>6</b><span>ways to play, each with a Start button</span></li>
+      <li><b>17</b><span>kinds of gift action</span></li>
+    </ul>
+  </section>
+
+  <!-- HOW A PROMPT PLAYS OUT -->
+  <section class="gp-sec" id="how">
+    <div class="sec-head"><p class="eyebrow">How it plays</p><h2>How a launch plays out</h2><p>No commands to learn. If your viewers can type an answer, they can play.</p></div>
+    <ol class="steps wn-steps">
+      <li class="step glass"><span class="step-num">1</span><h3>A prompt appears</h3><p>Like <b>Name a fruit</b> or <b>Name a word that rhymes with “hat”</b>. Press Start and the countdown begins: 25 seconds, or anything from 10 to 120.</p></li>
+      <li class="step glass"><span class="step-num">2</span><h3>Chat answers</h3><p>Viewers type an answer in chat, like <b>durian</b>. One vote each, and their last answer counts. The answers and their votes stack up live on screen. You can answer too.</p></li>
+      <li class="step glass"><span class="step-num">3</span><h3>The top answer launches</h3><p>At zero, the answer with the most votes takes off. (Or the rarest one, or a random voter’s: you pick.) The rarer it is, the farther it flies.</p></li>
+      <li class="step glass"><span class="step-num">4</span><h3>It lands, everyone scores</h3><p>The ride stops on the answer’s rarity. Everyone who voted for it earns its light-years on the leaderboard, and whoever said it first gets a bonus. Then the next prompt starts by itself.</p></li>
+    </ol>
+  </section>
+
+  <!-- RARITIES -->
+  <section class="gp-sec" id="rarity">
+    <div class="sec-head"><p class="eyebrow">How rare is it?</p><h2>Six rarities, from Stardust to Supernova</h2><p>Every prompt’s answers are sorted from the one everybody says to the one almost nobody thinks of. A perfect flight of seven Supernovas is 7,000 light-years.</p></div>
+    <ol class="nb-ladder">
+      <li class="glass r1"><b>Stardust</b><span>100 light-years</span><em>The first thing everyone thinks of</em></li>
+      <li class="glass r2"><b>Satellite</b><span>200 light-years</span><em>Common, but not the most obvious</em></li>
+      <li class="glass r3"><b>Moonshot</b><span>350 light-years</span><em>A good pick</em></li>
+      <li class="glass r4"><b>Far Out</b><span>600 light-years</span><em>Most people wouldn’t think of it</em></li>
+      <li class="glass r5"><b>Alien</b><span>800 light-years</span><em>Wait, who even knows that?</em></li>
+      <li class="glass r6"><b>Supernova</b><span>1,000 light-years</span><em>The rarest answers there are</em></li>
+    </ol>
+  </section>
+
+  <!-- SIX WAYS TO PLAY -->
+  <section class="gp-sec" id="modes">
+    <div class="sec-head"><p class="eyebrow">Six ways to play</p><h2>With your chat, against it, or on your own</h2><p>Pick one on the start screen and press its Start button. You can switch any time from the menu (Esc).</p></div>
+    <div class="gp-new wn-modes nb-modes">
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/voting.webp" type="image/webp"><img src="../assets/img/games/nebullion/voting.jpg" width="1280" height="720" loading="lazy" alt="Chat together: chat’s answers and votes on the left, the top answer NUDIBRANCH at the bottom and a countdown at 22"></picture><figcaption><b>Chat together</b><span>The classic. Everyone votes, you included: type an answer in the game window and press Enter, and it counts as one vote like a viewer’s. The top answer launches.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/versus.webp" type="image/webp"><img src="../assets/img/games/nebullion/versus.jpg" width="1280" height="720" loading="lazy" alt="Streamer vs Chat: two tractors side by side, chat’s WATERMELON on Satellite and the streamer’s DURIAN on Alien"></picture><figcaption><b>Streamer vs Chat</b><span>Two rides side by side, one prompt, one countdown. Chat votes as usual and you type your own answer, shown as dots so chat can’t copy it. Both launch at zero, and the rarer answer goes farther.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/everyone.webp" type="image/webp"><img src="../assets/img/games/nebullion/everyone.jpg" width="1280" height="720" loading="lazy" alt="Everyone flies on Name a farm animal: 12 answers in, each viewer’s answer with its own rarity and light-years, Emu and Yak on Alien"></picture><figcaption><b>Everyone flies</b><span>No voting. Every viewer’s own answer flies their own ride and scores on its own, so the person who says “zebu” gets the credit. Answers stay secret until launch.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/alone.webp" type="image/webp"><img src="../assets/img/games/nebullion/alone.jpg" width="1280" height="720" loading="lazy" alt="Just me on Name a vegetable: KOHLRABI lands on Alien, +800 light-years"></picture><figcaption><b>Just me</b><span>No chat needed. Type an answer, press Enter, and see how rare it was right away. Good for warming up before you go LIVE, or for a quiet stream.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/rush.webp" type="image/webp"><img src="../assets/img/games/nebullion/rush.jpg" width="1280" height="720" loading="lazy" alt="Meteor Rush on Name a fruit: CRASH! 11 answers, your best yet, rarest DURIAN"></picture><figcaption><b>Meteor Rush</b><span>A meteor is coming. Every new answer, from chat or from you, pushes it back. Repeats don’t count. How many answers can you all find before it hits?</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/comet.webp" type="image/webp"><img src="../assets/img/games/nebullion/comet.jpg" width="1280" height="720" loading="lazy" alt="Hot Comet on Name a farm animal: STREAMER GOT HIT! after 2 answers in a row, with hearts for chat and the streamer"></picture><figcaption><b>Hot Comet</b><span>You and chat take turns answering the same prompt, with no repeats. Run dry and the comet hits you. Three hearts each; first to lose them all loses.</span></figcaption></figure>
+    </div>
+    <div class="nb-far">
+      <div class="glass"><h3>Unlimited</h3><p>Flight after flight. The distance never resets, so the ride keeps going deeper into space.</p></div>
+      <div class="glass"><h3>Flights of 7</h3><p>Seven prompts, then back to Earth for a fresh start and a new best to beat.</p></div>
+      <div class="glass"><h3>Pack tour</h3><p>One pack from its first flight to its last, with your best score saved for each.</p></div>
+      <div class="glass"><h3>Daily flight</h3><p>Seven prompts a day, the same for every streamer who plays. Keep a streak, and play the last seven days.</p></div>
+    </div>
+  </section>
+
+  <!-- WORLDS AND PACKS -->
+  <section class="gp-sec gp-about nb-worlds" id="packs">
+    <div class="gp-about-copy">
+      <p class="eyebrow">13 packs, 69 places</p>
+      <h2>A world that fits the question</h2>
+      <p>Every pack has its own pixel-art world, ride and colors. On top of that, 56 places match the question itself: a golf course for golf questions, a farm for farm animals, a kitchen, a castle, a haunted house, the ocean. When the question changes, one world rolls into the next with no cut.</p>
+      <p>Turn packs on and off in the menu. After each flight, chat votes on the next pack by typing 1 to 4, or you can mix them or stick to one.</p>
+    </div>
+    <div class="shot-frame wn-shot"><picture><source srcset="../assets/img/games/nebullion/worlds.webp" type="image/webp"><img src="../assets/img/games/nebullion/worlds.jpg" width="1280" height="720" loading="lazy" alt="Four worlds: a plane over a windmill and pyramids, a rocket landing on a planet, a paper plane by an open book in a library, and a jeep by a jungle temple"></picture></div>
+  </section>
+  <section class="gp-sec nb-packs-wrap">
+    <ul class="nb-packs">
+      <li class="glass"><b>Animal Kingdom</b><span>From house pets to deep-sea weirdos</span><em>Safari · jeep</em></li>
+      <li class="glass"><b>Food &amp; Drink</b><span>Snacks, dishes and things in your fridge</span><em>Snack Street · hot dog car</em></li>
+      <li class="glass"><b>Around the World</b><span>Countries, cities, rivers and flags</span><em>World Tour · plane</em></li>
+      <li class="glass"><b>Game On</b><span>Teams, sports and gear</span><em>The Big Game · ball</em></li>
+      <li class="glass"><b>Turn It Up</b><span>Instruments, genres, bands and stage talk</span><em>The World Tour Stage · boombox</em></li>
+      <li class="glass"><b>Games &amp; Internet</b><span>Video games, board games and online life</span><em>Player One · controller</em></li>
+      <li class="glass"><b>Everyday Life</b><span>Around the house, at school and out the door</span><em>The Neighborhood · shopping cart</em></li>
+      <li class="glass"><b>Word Play</b><span>Rhymes, tricky letters and weird spellings</span><em>The Library · paper plane</em></li>
+      <li class="glass"><b>Famous Faces</b><span>Singers, stars, athletes and history makers</span><em>The Red Carpet · limo</em></li>
+      <li class="glass"><b>Space &amp; Science</b><span>Planets, elements, the body and big ideas</span><em>Outer Space · rocket</em></li>
+      <li class="glass"><b>Movies &amp; TV</b><span>Blockbusters, cartoons and binge nights</span><em>Opening Night · popcorn bucket</em></li>
+      <li class="glass"><b>Legends &amp; Stories</b><span>Myths, monsters, fairy tales and books</span><em>The Beanstalk · little dragon</em></li>
+      <li class="glass"><b>Brand New</b><span>Shops, snacks and cars you know by heart</span><em>The Mega Mall · balloon bag</em></li>
+    </ul>
+  </section>
+
+  <!-- THE BIG GIFTS -->
+  <section class="gp-sec" id="gifts">
+    <div class="sec-head"><p class="eyebrow">Gifts that matter</p><h2>Every gift changes the flight</h2><p>Helpers push chat toward a rare answer, chaos gets in the way, and every pop-up shows who did it.</p></div>
+    <div class="gp-new">
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/gifts.webp" type="image/webp"><img src="../assets/img/games/nebullion/gifts.jpg" width="1280" height="720" loading="lazy" alt="Hints on screen: letters of a hidden Supernova answer, a star chart of three answers with one rare, and a rarity next to every answer in the vote list"></picture><figcaption><b>Hints: Supernova letters, star charts and scans</b><span>Show letters of a hidden Supernova answer, three real answers where one is rare (but it doesn’t say which), or how rare every answer in the vote list is, for a few seconds.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/priority.webp" type="image/webp"><img src="../assets/img/games/nebullion/priority.jpg" width="1280" height="720" loading="lazy" alt="A Priority answer banner with a timer bar: the first real answer goes straight in"></picture><figcaption><b>Priority answer</b><span>The gifter gets the spotlight and 15 seconds (or the time you set). Their first real answer skips the vote and launches.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/chaos.webp" type="image/webp"><img src="../assets/img/games/nebullion/chaos.jpg" width="1280" height="720" loading="lazy" alt="Cosmic fog over the prompt and the votes, with pop-ups for a tractor beam and the fog"></picture><figcaption><b>Chaos: black holes, fog and tractor beams</b><span>A black hole swallows the top answer so it can’t be used. Cosmic fog hides the prompt and the votes. A tractor beam drags the ride back. Space junk throws in the most obvious answer there is. A Shield blocks the next one.</span></figcaption></figure>
+      <figure class="gp-new-card glass"><picture><source srcset="../assets/img/games/nebullion/supernova.webp" type="image/webp"><img src="../assets/img/games/nebullion/supernova.jpg" width="1280" height="720" loading="lazy" alt="SUPERNOVA, +2,000 light-years with a 2x distance tag, and the Top crew this week"></picture><figcaption><b>Fuel and warp boosts</b><span>Roses, likes and follows add fuel and push the ride farther. A Galaxy makes the prompt worth double the distance, up to 5x when they stack.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- WHAT VIEWERS CAN DO -->
+  <section class="gp-sec">
+    <div class="sec-head"><p class="eyebrow">Your chat, your rules</p><h2>What your viewers can do</h2><p>Pick any of these for any gift, for likes, follows and shares, or for chat commands. Amounts and times are yours to set.</p></div>
+    <div class="gp-acts">
+      <div class="gp-act glass good"><h3>Help chat go far</h3><p>Hints and helpers for a rarer answer.</p><ul class="gp-chips"><li>Fuel</li><li>Supernova letter</li><li>Star chart</li><li>Rarity scan</li><li>Priority answer</li><li>Shield</li><li>Launch now</li><li>More time</li></ul></div>
+      <div class="gp-act glass bad"><h3>Make it harder</h3><p>For viewers who like watching chat panic.</p><ul class="gp-chips"><li>Black hole</li><li>Ban a letter</li><li>Tractor beam</li><li>Space junk</li><li>Cosmic fog</li><li>Clear the votes</li><li>Less time</li></ul></div>
+      <div class="gp-act glass big"><h3>Change the prompt</h3><p>The big moments.</p><ul class="gp-chips"><li>Warp boost (double distance, stacks up to 5x)</li><li>New prompt</li></ul></div>
+    </div>
+    <p class="wn-note glass"><b>In Streamer vs Chat, chat fights back.</b> Fuel pushes chat’s ride, and the harder gifts hit <b>yours</b>: a black hole swallows your answer, a tractor beam drags your ride back, space junk replaces your answer, and Clear the votes wipes it so you have to type it again. Gifts sent while an answer is landing wait for the next prompt.</p>
+  </section>
+
+  <!-- READY-MADE SETUP -->
+  <section class="gp-sec" id="setup">
+    <div class="sec-head"><p class="eyebrow">Ready on day one</p><h2>The gift setup it comes with</h2><p>Fun from the first gift. Change any of it in the launcher’s <b>Gift setup</b>, and press ▶ Test to try an action without a real gift.</p></div>
+    <div class="wn-setup glass">
+      <table>
+        <thead><tr><th scope="col">When a viewer sends…</th><th scope="col">This happens</th></tr></thead>
+        <tbody>
+          <tr><td>Rose</td><td class="g">Fuel: 10 light-years farther</td></tr>
+          <tr><td>Finger Heart</td><td class="g">Shows a letter of a hidden Supernova answer</td></tr>
+          <tr><td>Hand Hearts</td><td class="g">Star chart: three real answers, one of them rare</td></tr>
+          <tr><td>Perfume</td><td class="g">Rarity scan for 10 seconds</td></tr>
+          <tr><td>Doughnut</td><td class="gold">Priority answer for the gifter, 15 seconds</td></tr>
+          <tr><td>Corgi</td><td class="g">Shield: blocks the next harder gift</td></tr>
+          <tr><td>GG</td><td class="g">Launches the answers right now</td></tr>
+          <tr><td>Ice Cream Cone</td><td class="g">5 more seconds on the countdown</td></tr>
+          <tr><td>TikTok</td><td class="b">Cosmic fog for 6 seconds</td></tr>
+          <tr><td>Cap</td><td class="b">10 seconds off the countdown</td></tr>
+          <tr><td>Paper Crane</td><td class="b">Clears every vote</td></tr>
+          <tr><td>Love Painting</td><td class="b">Bans a letter: answers starting with it don’t count</td></tr>
+          <tr><td>Sunglasses</td><td class="b">Tractor beam: 200 light-years back</td></tr>
+          <tr><td>Money Gun</td><td class="b">Space junk: an obvious Stardust answer goes in</td></tr>
+          <tr><td>Swan</td><td class="b">A black hole swallows the top answer</td></tr>
+          <tr><td>Galaxy</td><td class="gold">Warp boost: double distance on this prompt</td></tr>
+          <tr><td>Interstellar</td><td class="b">New prompt</td></tr>
+          <tr><td>Every 500 likes</td><td class="g">Fuel: 25 light-years</td></tr>
+          <tr><td>A new follow</td><td class="g">Fuel: 50 light-years</td></tr>
+          <tr><td>A share</td><td class="g">5 more seconds on the countdown</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="wn-under">In Streamer vs Chat, the red ones hit the streamer, and fuel pushes chat’s ride. In Everyone flies, fuel also pushes the gifter’s own ride.</p>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="gp-sec">
+    <div class="sec-head"><p class="eyebrow">Made for streaming</p><h2>Built for your LIVE</h2></div>
+    <div class="mini-grid gp-feats">
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span><h4>One vote per viewer</h4><p>Each person’s last answer is their vote, so spamming doesn’t help and changing your mind does. The vote list shows every answer, its votes and who said it.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M17 14l2 2 3-4"/></svg></span><h4>Spelled their way</h4><p>Capitals, accents, emojis, “the” and plurals don’t matter, small typos are fixed, and other names count too (racoon or raccoon). One real word never turns into another.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span><h4>Count the ones it missed</h4><p>If two viewers say a real word the game doesn’t know, it shows as a button. Click it to count the answer, and it’s saved for next time.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><h4>Daily flight</h4><p>Seven prompts picked by the date, the same for every streamer. Compare with friends, keep a streak, and catch up on the last seven days.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></span><h4>A weekly leaderboard</h4><p>Everyone who voted for the answer that launched earns its light-years, and whoever said it first gets 100 more. Show this week or all time.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></span><h4>Star Log and Pilot</h4><p>Every answer that lands goes in your Star Log, pack by pack. Dress your pilot in six colors and ten hats you earn by playing.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><h4>Chat picks the next world</h4><p>After each flight, four packs come up and chat votes by typing 1 to 4. Or mix your packs, or keep to one.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><h4>Safe for your LIVE</h4><p>Add blocked answers of your own, and hide chat’s answers until launch if you like. Real people come up only as trivia answers, and names the game doesn’t know never show on screen.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h4>Your countdown</h4><p>10 seconds for chaos, 2 minutes for a slow chat. Start it with the Start button, or let it wait for the first answer.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="13" height="9" rx="1.5"/><rect x="17" y="4" width="4.5" height="9" rx="1"/><path d="M6 19h6M9 14v5"/></svg></span><h4>Wide or Tall, full screen</h4><p>Play in 16:9 or 9:16: every panel moves to fit, and the answers never cover the ride. Capture it in TikTok LIVE Studio or OBS.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/></svg></span><h4>Test before you go LIVE</h4><p>Every action has a ▶ Test button in Gift setup, so you can see what each gift does without a real one.</p></div>
+      <div class="mini glass"><span class="mi-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></span><h4>Share your flight</h4><p>Press C after a flight to copy your result, with no spoilers, to paste in your Discord or chat.</p></div>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="gp-sec gp-about wn-settings">
+    <div class="gp-about-copy">
+      <p class="eyebrow">Settings</p>
+      <h2>Make it fit your chat</h2>
+      <p>Press <b>Esc</b> in the game for the menu. Answers still count while it’s open.</p>
+      <ul class="checks">
+        <li><b>How you play:</b> the six ways to play, and how far (Unlimited, Flights of 7, Pack tour or Daily flight)</li>
+        <li><b>Which answer launches:</b> the most votes, the rarest answer, or a random voter</li>
+        <li><b>Packs:</b> turn each of the 13 on or off, and what happens after each flight</li>
+        <li><b>Screens:</b> match the question, match the pack, or always space</li>
+        <li><b>Countdown:</b> 10 to 120 seconds, starting right away or at the first answer, and how long to look at the answers</li>
+        <li><b>How chat answers:</b> just the answer, or only <b>!a answer</b></li>
+        <li><b>On screen:</b> chat’s answers shown or hidden until launch, and your own answer as dots or shown</li>
+        <li><b>Fix small typos, count missing answers, blocked answers, sound and the leaderboard</b></li>
+      </ul>
+    </div>
+    <div class="shot-frame wn-shot"><picture><source srcset="../assets/img/games/nebullion/settings.webp" type="image/webp"><img src="../assets/img/games/nebullion/settings.jpg" width="1280" height="720" loading="lazy" alt="The Nebullion menu on How you play: six ways to play with Start buttons, How far, and which answer launches"></picture></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="gp-sec" id="faq">
+    <div class="sec-head"><p class="eyebrow">FAQ</p><h2>Questions about Nebullion</h2></div>
+    <div class="faq">
+      <details><summary>How do viewers answer?</summary><p>They type the answer in chat on its own, like <b>nudibranch</b>, or <b>!a nudibranch</b>. Everyone gets one vote, and their last answer is the one that counts. You can switch to <b>!a</b> only in the menu, so normal chatting never votes by accident.</p></details>
+      <details><summary>Can I play too?</summary><p>Yes. Click the game window, type your answer and press Enter. In Chat together it’s one vote, the same as a viewer’s. In Streamer vs Chat it flies your own ride. In Just me there’s no chat at all, and you see how rare it was right away.</p></details>
+      <details><summary>What makes an answer rare?</summary><p>Every prompt’s answers are sorted into six rarities, from Stardust (the one everybody says) to Supernova (the one almost nobody thinks of). The rarer the answer, the farther the ride goes: 100 light-years for Stardust, up to 1,000 for Supernova.</p></details>
+      <details><summary>What if a right answer isn’t on the list?</summary><p>Nebullion knows over 238,000 answers, but nobody knows everything. If two viewers say a real word it doesn’t know, a button shows up and you can click it to count the answer. It’s saved for next time. For your own answer, press Enter twice. You can turn this off in the menu.</p></details>
+      <details><summary>Does spelling matter?</summary><p>Not much. Capitals, accents, emojis, “a” and “the”, and plurals are ignored. Small typos are fixed (you can turn that off), but one real word never turns into a different one. Other names for the same thing count too.</p></details>
+      <details><summary>How does Streamer vs Chat work?</summary><p>You and chat get the same prompt and the same countdown, with a ride each. Chat votes as usual; you type your answer and press Enter. It shows as dots so chat can’t copy it. At zero both answers launch, and each ride goes as far as its answer’s rarity. Chat’s harder gifts hit you.</p></details>
+      <details><summary>What are Meteor Rush and Hot Comet?</summary><p>In Meteor Rush, every new answer from anyone pushes a meteor back, and the game counts how many you all found before it hits. In Hot Comet, you and chat take turns answering the same prompt with no repeats; whoever runs dry loses a heart, and three lost hearts loses the round.</p></details>
+      <details><summary>What’s the Daily flight?</summary><p>Seven prompts picked by the date, so every streamer playing Nebullion gets the same ones that day. Play it for a streak, catch up on the last seven days, and keep going with bonus flights after.</p></details>
+      <details><summary>How are points worked out?</summary><p>When an answer lands, everyone who voted for it gets its light-years on the leaderboard (double or more with a warp boost), and the viewer who said it first gets 100 more. The leaderboard shows this week or all time.</p></details>
+      <details><summary>Can my chat put bad words or names on the screen?</summary><p>There are no weapon prompts, and you can add your own blocked answers in the menu. Real people only come up as answers to trivia prompts. A name the game doesn’t know is never shown on screen, so nobody can put a private person’s name up. You can also hide chat’s answers until launch.</p></details>
+      <details><summary>Does it need a big chat?</summary><p>No. Just me needs no chat at all, and in the other ways to play you can make the countdown wait for the first answer, so a quiet chat never wastes a prompt.</p></details>
+      <details><summary>Where do the answers come from?</summary><p>The prompts and rarities are our own, and some of the long answer lists come from open data, credited in the game’s LICENSES file. The people, teams, places and brands in the answers didn’t make Nebullion and don’t endorse it.</p></details>
+    </div>
+  </section>
+
+  <!-- GET IT -->
+  <section class="gp-sec" id="get">
+    <div class="sec-head"><p class="eyebrow">Get it</p><h2>Want Nebullion on your stream?</h2><p>The game unlocks with the Nebullion role in our Discord, or with Star Pass, and shows up in your launcher by itself.</p></div>
+    <div class="gp-choices">
+      <article class="gp-choice glass main">
+        <span class="gp-choice-tag">I want it</span>
+        <h3>Get the game</h3>
+        <ol class="gp-steps">
+          <li><b>Join our Discord.</b> That’s where the game’s role is given out, and where testers get it first.</li>
+          <li><b>Get the Nebullion role.</b> How it’s handed out, and the price, are announced in the Discord at launch. Star Pass unlocks it too.</li>
+          <li><b>Sign in to the launcher with Discord.</b> Nebullion appears in your Library. Press Install, then Play.</li>
+        </ol>
+        <div class="cta-row">
+          <a class="btn discord big" href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M15 10.5h.01"/></svg>Get it on Discord</a>
+        </div>
+      </article>
+      <article class="gp-choice glass">
+        <span class="gp-choice-tag soft">Just looking</span>
+        <h3>Start with the free launcher</h3>
+        <p>Overlays, alert sounds, chat text to speech and LIVE stats are free, with no game needed. Nebullion shows on the launcher’s Home page, ready for when you want it.</p>
+        <div class="cta-row">
+          <a class="btn ghost big" href="https://github.com/tyzy-creator/nebula-arcade-test/releases/latest/download/Nebula-Arcade-Test-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download the launcher</a>
+        </div>
+        <p class="gp-small">Windows 10 and 11. Windows may warn you the first time: press <b>More info</b>, then <b>Run anyway</b>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- NEEDS -->
+  <section class="gp-sec gp-needs-wrap">
+    <div class="gp-needs glass">
+      <h2>What you need</h2>
+      <ul class="checks">
+        <li>A Windows 10 or 11 PC</li>
+        <li>The free Nebula Arcade launcher and a Discord account</li>
+        <li>Your TikTok username (TikFinity or BetterTok Desktop work too, but aren’t needed)</li>
+        <li>TikTok LIVE Studio or OBS to show the game on stream</li>
+        <li>A chat that thinks outside the box (or just you, in Just me)</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<div class="gp-lightbox" id="lightbox" hidden>
+  <button class="gp-lb-close" type="button" aria-label="Close">×</button>
+  <img alt="">
+</div>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-text"><span class="b-neb">NEBULA</span><span class="b-arc">ARCADE</span></span></a>
+      <p>Chat-powered games for TikTok LIVE.</p>
+    </div>
+    <div class="foot-col"><h4>Explore</h4><a href="../index.html#how">How it works</a><a href="../index.html#games">Games</a><a href="index.html">All games</a><a href="../index.html#launcher">Launcher</a><a href="../index.html#download">Download</a><a href="../index.html#faq">FAQ</a></div>
+    <div class="foot-col"><h4>Community</h4><a href="https://discord.gg/Rz5zEhYa9Q" target="_blank" rel="noopener">Discord</a><a href="../index.html#support">Get help</a></div>
+    <div class="foot-col"><h4>Legal</h4><a href="../terms.html">Terms of Service</a><a href="../privacy.html">Privacy Policy</a></div>
+  </div>
+  <p class="disclaimer">Nebula Arcade is an independent studio. Not affiliated with or endorsed by TikTok, ByteDance, TikFinity, BetterTok, Discord, Mojang or Microsoft. © 2026 Nebula Arcade.</p>
+</footer>
+
+<script src="../assets/stars.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/game.js"></script>
+</body>
+</html>
